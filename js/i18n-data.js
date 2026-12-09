@@ -530,7 +530,13 @@ window.APP_I18N = {
   "err404.h1": "找不到這個頁面",
   "err404.lead": "這個網址沒有對應的頁面，連結可能已經失效，或是在輸入時打錯了。你可以回到首頁重新開始，或直接前往研究方向總覽。",
   "err404.home": "回首頁",
-  "err404.research": "看研究方向"
+  "err404.research": "看研究方向",
+  "ui.search.label": "搜尋",
+  "ui.search.scope": "站內搜尋",
+  "ui.search.placeholder": "輸入關鍵字，例如：基因組",
+  "ui.search.hint": "↑ ↓ 選擇　Enter 前往　Esc 關閉",
+  "ui.search.empty": "沒有找到符合的內容，換個更短或更通用的詞試試。",
+  "ui.search.close": "關閉"
  },
  "en": {
   "home.hero-title.h1": "Laboratory of Applied AI &amp;<br /><em>Bioinformatics</em>",
@@ -1062,7 +1068,13 @@ window.APP_I18N = {
   "err404.h1": "Page not found",
   "err404.lead": "That address does not match any page — the link may have expired, or it was mistyped. Start again from the home page, or jump straight to our research overview.",
   "err404.home": "Back to home",
-  "err404.research": "View research"
+  "err404.research": "View research",
+  "ui.search.label": "Search",
+  "ui.search.scope": "Search this site",
+  "ui.search.placeholder": "Type a keyword, e.g. genomics",
+  "ui.search.hint": "↑ ↓ to choose　Enter to open　Esc to close",
+  "ui.search.empty": "Nothing matched. Try a shorter or broader word.",
+  "ui.search.close": "Close"
  },
  "meta": {
   "zh-Hant": {

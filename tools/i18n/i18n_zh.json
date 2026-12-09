@@ -2118,5 +2118,29 @@
  {
   "key": "err404.research",
   "zh": "看研究方向"
+ },
+ {
+  "key": "ui.search.label",
+  "zh": "搜尋"
+ },
+ {
+  "key": "ui.search.scope",
+  "zh": "站內搜尋"
+ },
+ {
+  "key": "ui.search.placeholder",
+  "zh": "輸入關鍵字，例如：基因組"
+ },
+ {
+  "key": "ui.search.hint",
+  "zh": "↑ ↓ 選擇　Enter 前往　Esc 關閉"
+ },
+ {
+  "key": "ui.search.empty",
+  "zh": "沒有找到符合的內容，換個更短或更通用的詞試試。"
+ },
+ {
+  "key": "ui.search.close",
+  "zh": "關閉"
  }
 ]

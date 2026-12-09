@@ -528,5 +528,11 @@
  "err404.h1": "Page not found",
  "err404.lead": "That address does not match any page — the link may have expired, or it was mistyped. Start again from the home page, or jump straight to our research overview.",
  "err404.home": "Back to home",
- "err404.research": "View research"
+ "err404.research": "View research",
+ "ui.search.label": "Search",
+ "ui.search.scope": "Search this site",
+ "ui.search.placeholder": "Type a keyword, e.g. genomics",
+ "ui.search.hint": "↑ ↓ to choose　Enter to open　Esc to close",
+ "ui.search.empty": "Nothing matched. Try a shorter or broader word.",
+ "ui.search.close": "Close"
 }

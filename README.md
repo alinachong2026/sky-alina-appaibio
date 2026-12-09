@@ -53,9 +53,13 @@ appaibio-rebuild/        ← zip 解壓後的內容即為此層，不會再多�
 ├── js/
 │   ├── main.js         導覽、進場動畫、計數器、卡片展開、Scroll Spy、回到頂端、Hero 影片
 │   ├── form.js         表單驗證與 AJAX 送出
+│   ├── search.js       站內搜尋面板（Ctrl / ⌘ + K 或「/」）
+│   ├── search-index.js 搜尋索引（產生檔，勿手改）
 │   ├── i18n-data.js    中英字典（產生檔，勿手改）
 │   └── i18n.js         語言切換邏輯
-├── tools/i18n/         字典產生器與來源 JSON（改文案從這裡改）
+├── tools/
+│   ├── i18n/           字典產生器與來源 JSON（改文案從這裡改）
+│   └── search/         搜尋索引產生器（改內文後重跑）
 ├── fonts/              自架字體（6 個 woff2）
 ├── images/             主視覺、研究插畫、CTA 背景、圖示組、社群分享圖
 └── README.md           本說明文件
@@ -81,7 +85,7 @@ HTML / CSS / JS 均以繁體中文註解說明區塊用途與邏輯，class 採�
 | 圓角 | 20px（卡片、hero 按鈕）／999px（膠囊按鈕與標籤）／12px（輸入框） | 一致的字形語言 |
 | 容器寬 | `--container: 1240px` + 左右內距 `clamp(20px, 2.6vw, 32px)` | 1440 寬下內容 1176px，1280 筆電不出橫向捲軸 |
 | 區塊留白 | `clamp(64px, 8.5vw, 118px)` | 隨視窗自適應的呼吸感 |
-| 基準字級 | `html { font-size: 19.5px }`（≥961px）／16px（≤960px）／15.5px（≤480px） | 桌機閱讀舒適，全站 rem 級距同步縮放 |
+| 基準字級 | `html { font-size: 18px }`（≥961px）／16px（≤960px）／15.5px（≤480px） | 桌機閱讀舒適，全站 rem 級距同步縮放 |
 
 版面以 **CSS Grid + Flexbox** 建立：`about-grid`、`card-grid`、`research-layout`、
 `join-layout`、`footer-top` 皆為 Grid；卡片內部與導覽列為 Flexbox。
@@ -133,7 +137,7 @@ HTML / CSS / JS 均以繁體中文註解說明區塊用途與邏輯，class 採�
 | 項目 | 做法 |
 |---|---|
 | 標記 | 內容節點用 `data-i18n="key"`；屬性（`alt`、`aria-label`、`placeholder`、`title`）用 `data-i18n-attr="attr:key"` |
-| 字典 | `js/i18n-data.js`，`zh-Hant` 與 `en` 各 530 條，另含九頁 `<title>` 與 meta description；由 `tools/i18n/build_i18n.py` 產生 |
+| 字典 | `js/i18n-data.js`，`zh-Hant` 與 `en` 各 536 條，另含九頁 `<title>` 與 meta description；由 `tools/i18n/build_i18n.py` 產生 |
 | 切換邏輯 | 只改文字與屬性，不動 class / id 與頁面結構；同步 `<html lang>` 與 `aria-pressed`，並發出 `langchange` 事件 |
 | 可存取性 | 切換鈕為 `role="group"` + `aria-pressed`，鍵盤可操作 |
 
@@ -148,7 +152,21 @@ HTML / CSS / JS 均以繁體中文註解說明區塊用途與邏輯，class 採�
 不離開頁面即可看到成功或失敗提示。部署後在 Netlify 後台 **Forms** 分頁可看到名為 `join`
 的表單與提交紀錄。
 
-### 4.5 無障礙與效能
+### 4.5 站內搜尋
+
+導覽列右側（手機收進抽屜）有一顆放大鏡，點開是全站搜尋面板；
+也可以按 `Ctrl + K`（macOS 為 `⌘ + K`）或直接輸入 `/` 打開。
+
+| 項目 | 做法 |
+|---|---|
+| 索引 | `js/search-index.js` 由 `tools/search/build_search.py` 掃描各頁 `<main>` 產生，共 45 條：以 h1／h2／h3 切段，記下標題、錨點與中英正文 |
+| 命中規則 | 以空白切詞、逐詞比對；標題 6 分、開頭 4 分、正文 2 分，最多顯示 8 條 |
+| 跨語言 | 中文介面輸入英文也找得到（另一語言再搜一次，權重 ×0.8） |
+| 操作 | ↑ ↓ 選擇、Enter 前往、Esc 關閉；結果直接跳到該段錨點，捲動位置已扣掉固定導覽列 |
+| 提示 | 命中詞以 `<mark>` 高亮；沒有結果時顯示「換個更通用的詞」提示 |
+| 效能 | 索引是純 JS 陣列，面板開啟時不發任何請求，`file://` 直接開也能用 |
+
+### 4.6 無障礙與效能
 
 - 跳至主要內容連結（`.skip-link`）、`:focus-visible` 焦點框、`aria-expanded` /
   `aria-controls` / `aria-current` / `aria-live`。
@@ -240,7 +258,19 @@ python -m http.server 8000
 圖片集中在 `images/`，命名即用途（`research-*.jpg`、`cta-bridge.jpg`、`og-cover.jpg` 等）。
 社群分享圖固定 1200×630；研究插畫建議長邊 ≤1600px、單張 ≤250 KB。
 
-### 8.3 字體
+### 8.4 更新搜尋索引
+
+改了任何一頁的內文或標題之後，執行：
+
+```bash
+python tools/search/build_search.py
+```
+
+它會重寫 `js/search-index.js`（同樣是產生檔，手改會在下次重跑時被覆蓋），
+並印出索引條數。新增段落時只要用正常的 h2／h3 標題、並讓最近的容器帶 `id`，
+就會自動成為一筆可跳轉的結果。
+
+### 8.5 字體
 
 `fonts/` 內為 Inter 可變字體與 Source Serif 4（正體／斜體，各含 latin 與 latin-ext 子集），
 `@font-face` 寫在 `css/style.css` 開頭並以 `unicode-range` 分段。中文走系統字體，

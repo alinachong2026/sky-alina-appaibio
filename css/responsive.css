@@ -282,6 +282,33 @@
     color: var(--ink);
   }
 
+  /* 2.2.1b 搜尋：桌機只放圖示，抽屜裡變成一整列並帶文字 */
+  .nav-search {
+    display: flex;
+    width: 100%;
+    margin: 22px 0 0;
+    padding: 13px 18px;
+    justify-content: flex-start;
+    border-color: rgba(255, 255, 255, 0.36);
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+  }
+
+  .nav-search svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .nav-search__label {
+    display: inline;
+  }
+
+  .site-header.is-transparent .nav-search {
+    border-color: rgba(255, 255, 255, 0.36);
+    color: rgba(255, 255, 255, 0.9);
+  }
+
   /* 2.2.2 矮螢幕（≤720px 高，如 360×640）：改由頂部排列並縮小間距，
      避免六個選單加 CTA 被置中裁切 */
   @media (max-height: 720px) {
@@ -302,6 +329,12 @@
 
     .nav .lang-toggle {
       margin-top: 14px;
+    }
+
+    .nav .nav-search {
+      margin-top: 12px;
+      padding: 11px 18px;
+      font-size: 0.9rem;
     }
   }
 
