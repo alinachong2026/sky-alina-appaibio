@@ -7,16 +7,19 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Frame-Options: SAMEORIGIN
 
-# 靜態資源一日／一週快取；刻意不加 immutable，
-# 這樣改版後檔名不變也能即時更新（本專案沒有檔案指紋機制）。
+# 本專案沒有檔案指紋（檔名固定為 style.css、main.js…），改版後同名檔案必須立刻生效，
+# 所以 css / js 一律 must-revalidate：瀏覽器每次帶 ETag 問一次，沒改就回 304，成本極低。
+# 之前設成 max-age=86400，使用者會拿著舊 CSS 一整天，畫面就變成「HTML 是新的、樣式是舊的」。
 /css/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=0, must-revalidate
 
 /js/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=0, must-revalidate
 
+# 圖片會被替換（hero、研究插畫），縮短到一小時，換圖後才不會看不到。
 /images/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=3600
 
+# 字體檔名固定、內容穩定，可以長快取。
 /fonts/*
   Cache-Control: public, max-age=604800

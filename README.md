@@ -219,7 +219,7 @@ HTML / CSS / JS 均以繁體中文註解說明區塊用途與邏輯，class 採�
 | 檔案 | 作用 | 要改的地方 |
 |---|---|---|
 | `404.html` | Netlify 找不到路徑時自動回傳 | OG 與 canonical 的網域 |
-| `_headers` | `X-Content-Type-Options`、`Referrer-Policy`、`Permissions-Policy`、`X-Frame-Options`；`css` / `js` 快取一日、`images` 與 `fonts` 一週 | 通常不用改 |
+| `_headers` | `X-Content-Type-Options`、`Referrer-Policy`、`Permissions-Policy`、`X-Frame-Options`；`css` / `js` 每次回源驗證（`max-age=0, must-revalidate`）、`images` 一小時、`fonts` 一週 | 通常不用改 |
 | `robots.txt` | 允許全部檢索並宣告 sitemap | `Sitemap:` 那行的網域 |
 | `sitemap.xml` | 八個內容頁的站點地圖 | 每條 `<loc>` 的網域 |
 | `manifest.webmanifest` | PWA 基本資訊（站名、`#081C26` 主題色、192 / 512 圖示） | 改放子目錄時才需調 `start_url` / `scope` |
