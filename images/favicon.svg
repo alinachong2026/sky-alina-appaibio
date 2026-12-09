@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AppAIBio Lab">
+  <!-- 網站圖示：深藍圓底 + 青綠 DNA 雙螺旋，與導覽列品牌標誌一致 -->
+  <rect width="64" height="64" rx="14" fill="#081c26" />
+  <g fill="none" stroke="#5eead4" stroke-width="2.4" stroke-linecap="round">
+    <path d="M24 12c0 12 16 12 16 20s-16 8-16 20" />
+    <path d="M40 12c0 12-16 12-16 20s16 8 16 20" />
+    <path d="M26.4 20h11.2M24.6 28h14.8M24.6 36h14.8M26.4 44h11.2" />
+  </g>
+</svg>

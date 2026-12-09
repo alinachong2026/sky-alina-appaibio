@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     AppAIBio Lab — 首頁 index.html
+     專案：AppAIBio Lab 官網重構（多頁響應式靜態網站）
+     說明：本頁為網站入口，包含主視覺、實驗室簡介、研究方向預覽、
+          數據列、最新動態與行動呼籲區塊。
+     結構：header → main（hero / about / research / stats / news / cta）→ footer
+     ========================================================================== -->
+<html lang="zh-Hant">
+  <head>
+    <!-- 1. 文件基本設定 -->
+    <meta charset="UTF-8" />
+    <!-- 標記 JS 可用；沒有這行時，進場動畫的初始隱藏不會生效（無 JS 時內容仍可見） -->
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#081C26" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AppAIBio Lab — Applied AI &amp; Bioinformatics｜應用人工智能與生物信息實驗室</title>
+    <meta
+      name="description"
+      content="AppAIBio Lab（應用人工智能與生物信息實驗室）位於澳門中西創新學院，以計算建模、機器學習與科學模擬，推動多體學數據分析與農業健康應用。"
+    />
+    <meta name="author" content="AppAIBio Lab" />
+
+    <!-- 2. 社群分享預覽（Open Graph）與標準網址 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AppAIBio Lab" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="AppAIBio Lab — Applied AI &amp; Bioinformatics｜應用人工智能與生物信息實驗室" />
+    <meta property="og:description" content="AppAIBio Lab（應用人工智能與生物信息實驗室）位於澳門中西創新學院，以計算建模、機器學習與科學模擬，推動多體學數據分析與農業健康應用。" />
+    <meta property="og:url" content="https://appaibio-sky-alina.netlify.app/" />
+    <meta property="og:image" content="https://appaibio-sky-alina.netlify.app/images/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://appaibio-sky-alina.netlify.app/" />
+
+    <!-- 3. 字體：改為自架（fonts/ 目錄），不再連 Google Fonts CDN；
+         @font-face 定義寫在 css/style.css 開頭 -->
+
+    <!-- 4. 樣式表：主樣式 + 響應式（分開檔案，方便維護） -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body class="page-home" data-page="home">
+    <!-- 無障礙：讓鍵盤使用者可以直接跳到主要內容 -->
+    <a data-i18n="ui.skip" class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ====================================================================
+         導覽列：固定於頁首，首頁頂部為透明樣式（由 main.js 切換 class）
+         ==================================================================== -->
+    <header class="site-header is-transparent" id="siteHeader">
+      <div class="container header-inner">
+        <!-- 品牌標誌：以 SVG 繪製 DNA 雙螺旋，象徵生物資訊 -->
+        <a class="brand" href="index.html" aria-label="AppAIBio Laboratory home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+              <path d="M8 2c0 5 8 5 8 10s-8 5-8 10" />
+              <path d="M16 2c0 5-8 5-8 10s8 5 8 10" />
+              <path d="M9.3 6h5.4M8.4 10h7.2M8.4 14h7.2M9.3 18h5.4" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>AppAIBio</strong>
+          </span>
+        </a>
+
+        <!-- 主選單：桌機為水平列表，手機由 CSS 轉為全螢幕抽屜 -->
+        <nav data-i18n-attr="aria-label:home.nav.nav-aria-label" class="nav" id="primaryNav" aria-label="主導覽">
+          <ul class="nav-list">
+            <li><a data-i18n="ui.nav.home" class="nav-link" data-page="home" href="index.html">Home</a></li>
+            <li><a data-i18n="ui.nav.about" class="nav-link" data-page="about" href="about.html">About</a></li>
+            <li><a data-i18n="ui.nav.research" class="nav-link" data-page="research" href="research.html">Research</a></li>
+            <li><a data-i18n="ui.nav.people" class="nav-link" data-page="people" href="people.html">People</a></li>
+            <li><a data-i18n="ui.nav.publications" class="nav-link" data-page="publications" href="publications.html">Publications</a></li>
+            <li><a data-i18n="ui.nav.news" class="nav-link" data-page="news" href="news.html">News</a></li>
+            <li><a data-i18n="ui.nav.join" class="nav-link" data-page="join" href="join.html">Contact</a></li>
+          </ul>
+          <a data-i18n="ui.cta.activities" class="btn btn--ghost nav-cta" href="activities.html">Academic Activities</a>
+        
+          <!-- 語言切換：繁 / EN。狀態存於 localStorage，並同步 <html lang> -->
+          <div class="lang-toggle" role="group" aria-label="語言切換 / Language">
+            <button type="button" class="lang-toggle__btn is-active" data-lang="zh-Hant" aria-pressed="true">繁</button>
+            <button type="button" class="lang-toggle__btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+
+        <!-- 漢堡按鈕：僅在 960px 以下顯示 -->
+        <button data-i18n-attr="aria-label:home.nav-toggle.button-aria-label"
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+          aria-label="開啟選單"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ==================================================================
+           區塊一：主視覺（Hero）
+           滿版深色底圖 + 漸層遮罩，左側放置標語與行動按鈕。
+           ================================================================== -->
+      <section class="hero" aria-labelledby="heroTitle">
+        <!-- 背景層：靜圖為底（同時作為影片未載入或無法播放時的降級畫面），
+             影片疊在上方。aria-hidden 避免裝飾性內容被讀屏朗讀。 -->
+        <div class="hero__bg" aria-hidden="true">
+          <!-- preload="none" + 無 autoplay：由 js/main.js 判斷裝置與使用者偏好後才開始播放，
+               避免手機與「減少動態效果」使用者白白下載 2.7 MB 影片。
+               刻意不寫 poster：影片在播放成功前是 opacity: 0，poster 永遠看不到，
+               只會多下載一張 164 KB 的圖；靜態畫面統一由 .hero__bg 的底圖負責。 -->
+          <video
+            class="hero__video"
+            id="heroVideo"
+            muted
+            loop
+            playsinline
+            preload="none"
+            tabindex="-1"
+          >
+            <source src="images/hero-loop.webm" type="video/webm" />
+            <source src="images/hero-loop.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="container">
+          <div class="hero__inner">
+            <!-- 實驗室英文全名：品牌識別，兩種語言共用，不放進字典 -->
+            <p class="hero__badge">LABORATORY OF APPLIED AI &amp; BIOINFORMATICS</p>
+
+            <h1 data-i18n="home.hero-title.h1" class="hero__title" id="heroTitle">
+              應用人工智能與<br />
+              <em>生物信息實驗室</em>
+            </h1>
+
+            <p data-i18n="home.hero-lede.p" class="hero__lede">
+              計算建模、機器學習與科學仿真，聚焦多體學數據分析與農業健康應用。
+            </p>
+
+            <p data-i18n="home.hero-quote.p" class="hero__quote">
+              “Bridging AI Innovation and Life Sciences: From Multi-omics to Agri-Health.”
+            </p>
+
+            <!-- 三顆按鈕：方形圓角，圓角半徑與下方研究方向卡片一致（--radius）；三顆樣式統一、皆無箭頭 -->
+            <div class="hero__actions">
+              <a data-i18n="home.hero-actions.span" class="btn btn--outline-light" href="research.html">Explore research</a>
+              <a data-i18n="home.hero-actions.span-2" class="btn btn--outline-light" href="join.html">Join Us</a>
+              <a data-i18n="home.hero-actions.span-3" class="btn btn--outline-light" href="activities.html">Conference</a>
+            </div>
+
+            <!-- 研究範疇：小字圓點列表，置於按鈕之後（與原站順序一致） -->
+            <ul data-i18n-attr="aria-label:home.hero-meta.ul-aria-label" class="hero__meta" aria-label="研究範疇">
+              <li data-i18n="home.hero-meta.li">High-performance computing</li>
+              <li data-i18n="home.hero-meta.li-2">Deep learning for science</li>
+              <li data-i18n="home.hero-meta.li-3">Multi-omics modelling</li>
+              <li data-i18n="home.hero-meta.li-4">Computational medicine</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 向下捲動提示（純裝飾） -->
+        <div class="scroll-cue" aria-hidden="true"></div>
+      </section>
+
+      <!-- ==================================================================
+           區塊二：實驗室簡介
+           左側敘述、右側三大核心能力，形成不對稱雙欄。
+           ================================================================== -->
+      <section class="section" aria-labelledby="aboutTitle">
+        <div class="container about-grid">
+          <div class="about-copy" data-reveal>
+            <p data-i18n="home.eyebrow.p" class="eyebrow">01 — About the lab</p>
+            <h2 data-i18n="home.section-title.h2" class="section-title" id="aboutTitle">
+              一個把計算方法帶進生命科學的實驗室
+            </h2>
+            <p data-i18n="home.about-copy.p">
+              AppAIBio Lab 隸屬於澳門中西創新學院（Macau Millennium College）數字科技學院，
+              以「應用人工智能」與「生物信息學」為兩條主軸，處理從基因序列到臨床與農業表型的真實問題。
+            </p>
+            <p data-i18n="home.about-copy.p-2">
+              我們相信跨學科不是口號：生物學家提出機制，資料科學家建立模型，
+              臨床與農業夥伴驗證結果。實驗室以粵港澳大灣區為基地，
+              透過交流會與聯合研究，把方法論帶到真實場域。
+            </p>
+
+            <!-- 快速事實：以膠囊標籤呈現，避免佔用過多版面 -->
+            <ul class="about-facts">
+              <li data-i18n="home.chip.li" class="chip">Macau Millennium College</li>
+              <li data-i18n="home.chip.li-2" class="chip">Faculty of Digital Technology</li>
+              <li data-i18n="home.chip.li-3" class="chip">Multi-GPU workstation</li>
+              <li data-i18n="home.chip.li-4" class="chip">PyTorch · CUDA · LAMMPS</li>
+            </ul>
+          </div>
+
+          <!-- 三大核心能力：以細線列表呈現，比卡片更輕盈 -->
+          <ul class="pillars" data-reveal style="--delay: 0.12s">
+            <li>
+              <span data-i18n="home.pillars-num.span" class="pillars__num">01</span>
+              <div>
+                <h3 data-i18n="home.pillars-title.h3" class="pillars__title">高效能科學計算</h3>
+                <p data-i18n="home.pillars-desc.p" class="pillars__desc">
+                  以多 GPU 工作站與雲端算力資源，執行分子動力學、構象採樣與大規模序列分析。
+                </p>
+              </div>
+            </li>
+            <li>
+              <span data-i18n="home.pillars-num.span-2" class="pillars__num">02</span>
+              <div>
+                <h3 data-i18n="home.pillars-title.h3-2" class="pillars__title">面向科學的深度學習</h3>
+                <p data-i18n="home.pillars-desc.p-2" class="pillars__desc">
+                  從蛋白質結構預測到基因變異判讀，把模型輸出的數值轉譯成可解釋的生物學結論。
+                </p>
+              </div>
+            </li>
+            <li>
+              <span data-i18n="home.pillars-num.span-3" class="pillars__num">03</span>
+              <div>
+                <h3 data-i18n="home.pillars-title.h3-3" class="pillars__title">多體學數據建模</h3>
+                <p data-i18n="home.pillars-desc.p-3" class="pillars__desc">
+                  整合基因組、蛋白質體與代謝體資料，建立跨層次的關聯模型與生物標記候選清單。
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           區塊三：研究方向預覽
+           四張卡片，每張可點擊展開更詳細的說明（JS 互動重點）。
+           ================================================================== -->
+      <section class="section section--paper2" aria-labelledby="researchTitle">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p data-i18n="home.eyebrow.p-2" class="eyebrow">02 — Research</p>
+            <h2 data-i18n="home.section-title.h2-2" class="section-title" id="researchTitle">研究方向與旗艦項目</h2>
+            <p data-i18n="home.section-lede.p" class="section-lede">
+              四個彼此扣連的研究方向：從序列到結構、從模型到場域，
+              每一條都對應一個可交付的科學問題。
+            </p>
+          </div>
+
+          <div class="card-grid">
+            <!-- 卡片 1：AI for Genomics -->
+            <article class="card" data-reveal>
+              <div class="card__media">
+                <img data-i18n-attr="alt:home.card-media.img-alt"
+                  src="images/research-ai-genomics.jpg"
+                  alt="抽象插畫：DNA 雙螺旋與神經網絡節點連結，象徵人工智能應用於基因組學"
+                  loading="lazy"
+                />
+                <span data-i18n="home.card-index.span" class="card__index">01</span>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">
+                  <a data-i18n="home.card-title.a" href="research.html#ai-genomics">AI for Genomics</a>
+                </h3>
+                <p data-i18n="home.card-desc.p" class="card__desc">
+                  以深度學習判讀基因變異、預測疾病風險，支援精準醫療的臨床決策流程。
+                </p>
+                <ul class="card__tags">
+                  <li data-i18n="home.tag.li" class="tag">Deep learning</li>
+                  <li data-i18n="home.tag.li-2" class="tag">Variant calling</li>
+                  <li data-i18n="home.tag.li-3" class="tag">Precision medicine</li>
+                </ul>
+                <button
+                  class="card__expand"
+                  type="button"
+                  data-expand
+                  aria-expanded="false"
+                  aria-controls="panel-genomics"
+                >
+                  <span data-i18n="home.card-expand-text.span" class="card__expand-text">View details</span>
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                    <path d="M3 5.5 7 9.5l4-4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <!-- 可折疊面板：由 main.js 計算高度展開 -->
+                <div class="card__panel" id="panel-genomics">
+                  <div class="card__panel-inner">
+                    <span class="card__panel-lead" data-i18n="home.card-panel-inner.lead">我們把序列層的變異訊號與表現型資料對齊，建立可重複的分析流程：</span>
+                    <ul>
+                      <li data-i18n="home.card-panel-inner.li">基因組變異偵測與致病性排序</li>
+                      <li data-i18n="home.card-panel-inner.li-2">多基因風險分數與族群差異校正</li>
+                      <li data-i18n="home.card-panel-inner.li-3">模型可解釋性分析，輸出可供臨床討論的依據</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 卡片 2：Multi-omics -->
+            <article class="card" data-reveal style="--delay: 0.08s">
+              <div class="card__media">
+                <img data-i18n-attr="alt:home.card-media.img-alt-2"
+                  src="images/research-multiomics.jpg"
+                  alt="抽象插畫：多層同心環代表基因組、蛋白質體與代謝體資料層次"
+                  loading="lazy"
+                />
+                <span data-i18n="home.card-index.span-2" class="card__index">02</span>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">
+                  <a data-i18n="home.card-title.a-2" href="research.html#multi-omics">Multi-omics Integration</a>
+                </h3>
+                <p data-i18n="home.card-desc.p-2" class="card__desc">
+                  整合基因組、轉錄體、蛋白質體與代謝體，找出跨層次一致的生物標記。
+                </p>
+                <ul class="card__tags">
+                  <li data-i18n="home.tag.li-4" class="tag">Genomics</li>
+                  <li data-i18n="home.tag.li-5" class="tag">Proteomics</li>
+                  <li data-i18n="home.tag.li-6" class="tag">Metabolomics</li>
+                </ul>
+                <button
+                  class="card__expand"
+                  type="button"
+                  data-expand
+                  aria-expanded="false"
+                  aria-controls="panel-omics"
+                >
+                  <span data-i18n="home.card-expand-text.span-2" class="card__expand-text">View details</span>
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                    <path d="M3 5.5 7 9.5l4-4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <div class="card__panel" id="panel-omics">
+                  <div class="card__panel-inner">
+                    <span class="card__panel-lead" data-i18n="home.card-panel-inner.lead-2">單一體學往往只說一半的故事。我們以多層次整合方法降低雜訊：</span>
+                    <ul>
+                      <li data-i18n="home.card-panel-inner.li-4">批次效應校正與缺失值插補</li>
+                      <li data-i18n="home.card-panel-inner.li-5">跨體學特徵選擇與路徑富集分析</li>
+                      <li data-i18n="home.card-panel-inner.li-6">以外部隊列驗證標記的穩定性</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 卡片 3：Molecular simulation -->
+            <article class="card" data-reveal style="--delay: 0.16s">
+              <div class="card__media">
+                <img data-i18n-attr="alt:home.card-media.img-alt-3"
+                  src="images/research-simulation.jpg"
+                  alt="抽象插畫：分子動力學模擬中的粒子軌跡與分子結構"
+                  loading="lazy"
+                />
+                <span data-i18n="home.card-index.span-3" class="card__index">03</span>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">
+                  <a data-i18n="home.card-title.a-3" href="research.html#simulation">Molecular Simulation</a>
+                </h3>
+                <p data-i18n="home.card-desc.p-3" class="card__desc">
+                  以分子動力學與構象採樣，解釋突變、配體結合與材料界面的行為。
+                </p>
+                <ul class="card__tags">
+                  <li data-i18n="home.tag.li-7" class="tag">LAMMPS</li>
+                  <li data-i18n="home.tag.li-8" class="tag">MD simulation</li>
+                  <li data-i18n="home.tag.li-9" class="tag">GPU computing</li>
+                </ul>
+                <button
+                  class="card__expand"
+                  type="button"
+                  data-expand
+                  aria-expanded="false"
+                  aria-controls="panel-simulation"
+                >
+                  <span data-i18n="home.card-expand-text.span-3" class="card__expand-text">View details</span>
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                    <path d="M3 5.5 7 9.5l4-4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <div class="card__panel" id="panel-simulation">
+                  <div class="card__panel-inner">
+                    <span class="card__panel-lead" data-i18n="home.card-panel-inner.lead-3">模擬是介於理論與實驗之間的第三種證據。我們關注：</span>
+                    <ul>
+                      <li data-i18n="home.card-panel-inner.li-7">蛋白質構象變化與自由能計算</li>
+                      <li data-i18n="home.card-panel-inner.li-8">配體—受體結合模式篩選</li>
+                      <li data-i18n="home.card-panel-inner.li-9">以 GPU 加速縮短大規模篩選時間</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 卡片 4：Agri-health -->
+            <article class="card" data-reveal style="--delay: 0.24s">
+              <div class="card__media">
+                <img data-i18n-attr="alt:home.card-media.img-alt-4"
+                  src="images/research-agri-health.jpg"
+                  alt="抽象插畫：葉脈中的 DNA 雙螺旋與稻穗，象徵農業基因組與健康應用"
+                  loading="lazy"
+                />
+                <span data-i18n="home.card-index.span-4" class="card__index">04</span>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">
+                  <a data-i18n="home.card-title.a-4" href="research.html#agri-health">Agri-Health Genomics</a>
+                </h3>
+                <p data-i18n="home.card-desc.p-4" class="card__desc">
+                  以植物基因組與性狀資料，支援作物改良、病害早期診斷與精準營養。
+                </p>
+                <ul class="card__tags">
+                  <li data-i18n="home.tag.li-10" class="tag">Plant genomics</li>
+                  <li data-i18n="home.tag.li-11" class="tag">Crop traits</li>
+                  <li data-i18n="home.tag.li-12" class="tag">Food security</li>
+                </ul>
+                <button
+                  class="card__expand"
+                  type="button"
+                  data-expand
+                  aria-expanded="false"
+                  aria-controls="panel-agri"
+                >
+                  <span data-i18n="home.card-expand-text.span-4" class="card__expand-text">View details</span>
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                    <path d="M3 5.5 7 9.5l4-4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <div class="card__panel" id="panel-agri">
+                  <div class="card__panel-inner">
+                    <span class="card__panel-lead" data-i18n="home.card-panel-inner.lead-4">農業健康是「同一健康」（One Health）的起點。實驗室參與的工作包括：</span>
+                    <ul>
+                      <li data-i18n="home.card-panel-inner.li-10">作物泛基因組與基因功能預測</li>
+                      <li data-i18n="home.card-panel-inner.li-11">品質與營養性狀的分子標記輔助選育</li>
+                      <li data-i18n="home.card-panel-inner.li-12">田間影像與基因型資料的聯合分析</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           區塊四：數據列
+           數字由 main.js 的計數器動畫呈現（data-count）。
+           ================================================================== -->
+      <section data-i18n-attr="aria-label:home.section.section-aria-label" class="section section--tight section--ink" aria-label="實驗室概況數字">
+        <div class="container">
+          <div class="stats" data-reveal>
+            <div class="stat">
+              <p class="stat__value"><span data-i18n="home.stat-value.span" data-count="4">4</span></p>
+              <p data-i18n="home.stat-label.p" class="stat__label">Research directions<br />核心研究方向</p>
+            </div>
+            <div class="stat">
+              <p class="stat__value"><span data-i18n="home.stat-value.span-2" data-count="8">8</span></p>
+              <p data-i18n="home.stat-label.p-2" class="stat__label">AI salon sessions<br />AI 沙龍已舉辦期數</p>
+            </div>
+            <div class="stat">
+              <p class="stat__value"><span data-i18n="home.stat-value.span-3" data-count="1">1</span></p>
+              <p data-i18n="home.stat-label.p-3" class="stat__label">Cross-border forum<br />首屆跨境智慧健康交流會</p>
+            </div>
+            <div class="stat">
+              <p class="stat__value"><span data-i18n="home.stat-value.span-4" data-count="3">3</span></p>
+              <p data-i18n="home.stat-label.p-4" class="stat__label">Computing pillars<br />核心計算能力</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           區塊五：最新動態
+           以列表形式呈現三則消息，滑鼠移入整列右移。
+           ================================================================== -->
+      <section class="section" aria-labelledby="newsTitle">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p data-i18n="home.eyebrow.p-3" class="eyebrow">03 — News</p>
+            <h2 data-i18n="home.section-title.h2-3" class="section-title" id="newsTitle">最新動態</h2>
+            <p data-i18n="home.section-lede.p-2" class="section-lede">學術交流、研究成果與招募訊息。</p>
+          </div>
+
+          <ul class="news-list" data-reveal>
+            <li class="news-item">
+              <a class="news-item__link" href="news.html#forum-2026">
+                <span data-i18n="home.news-item-date.span" class="news-item__date">2026.08.14</span>
+                <span data-i18n="home.news-item-tag.span" class="news-item__tag">Event</span>
+                <span data-i18n="home.news-item-title.span" class="news-item__title">首屆跨境智慧健康交流會於中西創新學院舉行</span>
+                <span class="news-item__arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="news-item">
+              <a class="news-item__link" href="news.html#salon-8">
+                <span data-i18n="home.news-item-date.span-2" class="news-item__date">2025.06.19</span>
+                <span data-i18n="home.news-item-tag.span-2" class="news-item__tag">Seminar</span>
+                <span data-i18n="home.news-item-title.span-2" class="news-item__title">第八期 AI 沙龍：AI 結合基因組學，從定序走向精準醫療</span>
+                <span class="news-item__arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="news-item">
+              <a class="news-item__link" href="join.html">
+                <span data-i18n="home.news-item-date.span-3" class="news-item__date">Rolling</span>
+                <span data-i18n="home.news-item-tag.span-3" class="news-item__tag">Open call</span>
+                <span data-i18n="home.news-item-title.span-3" class="news-item__title">研究助理與實習生持續招募中（計算生物、資料科學背景優先）</span>
+                <span class="news-item__arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+
+          <p style="margin-top: 34px" data-reveal>
+            <a class="link-arrow" href="news.html">
+              <span data-i18n="home.link-arrow.a">All news</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           區塊六：行動呼籲（CTA）
+           深色背景圖 + 兩個按鈕，引導至聯絡與研究方向頁。
+           ================================================================== -->
+      <section class="cta" aria-labelledby="ctaTitle">
+        <div class="cta__bg" aria-hidden="true"></div>
+        <div class="container">
+          <p data-i18n="home.eyebrow.p-4" class="eyebrow" style="justify-content: center">04 — Collaborate</p>
+          <h2 data-i18n="home.cta-title.h2" class="cta__title" id="ctaTitle">Let’s build the next collaboration</h2>
+          <p data-i18n="home.cta-text.p" class="cta__text">
+            無論你是想攻讀研究學位、尋求跨學科合作，或代表產業端探索智慧健康應用，
+            我們都樂意從一次對話開始。
+          </p>
+          <div class="cta__actions">
+            <a class="btn btn--light" href="join.html">
+              <span data-i18n="home.cta-actions.span">Start a conversation</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a data-i18n="home.btn.a-5" class="btn btn--outline-light" href="research.html">See our work</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         頁尾：品牌、網站地圖、研究連結、聯絡資訊
+         ==================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>AppAIBio Lab</h3>
+            <p>
+              Laboratory of Applied AI &amp; Bioinformatics<br />
+              應用人工智能與生物信息實驗室<br />
+              澳門中西創新學院 Macau Millennium College
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.sitemap">Sitemap</h3>
+            <ul>
+              <li><a data-i18n="ui.nav.home" href="index.html">Home</a></li>
+              <li><a data-i18n="ui.nav.about" href="about.html">About</a></li>
+              <li><a data-i18n="ui.nav.research" href="research.html">Research</a></li>
+              <li><a data-i18n="ui.nav.people" href="people.html">People</a></li>
+              <li><a data-i18n="ui.nav.publications" href="publications.html">Publications</a></li>
+              <li><a data-i18n="ui.nav.news" href="news.html">News</a></li>
+              <li><a data-i18n="ui.nav.activities" href="activities.html">Activities</a></li>
+              <li><a data-i18n="ui.nav.join" href="join.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.research">Research</h3>
+            <ul>
+              <li><a data-i18n="home.footer-col.a-6" href="research.html#ai-genomics">AI for Genomics</a></li>
+              <li><a data-i18n="home.footer-col.a-7" href="research.html#multi-omics">Multi-omics</a></li>
+              <li><a data-i18n="home.footer-col.a-8" href="research.html#simulation">Molecular Simulation</a></li>
+              <li><a data-i18n="home.footer-col.a-9" href="research.html#agri-health">Agri-Health</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-col--contact">
+            <h3 data-i18n="ui.footer.contact">Contact</h3>
+            <ul>
+              <li><a href="mailto:appaibiommc@gmail.com">appaibiommc@gmail.com</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">GitHub</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">Twitter / X</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="home.footer-bottom.p">© <span id="year">2026</span> AppAIBio Lab. All rights reserved.</p>
+          <p data-i18n="home.footer-bottom.p-2">Laboratory of Applied AI &amp; Bioinformatics · Macau Millennium College</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 回到頂端按鈕（由 JS 控制顯示時機） -->
+    <button data-i18n-attr="aria-label:home.to-top.button-aria-label" class="to-top" id="toTop" type="button" aria-label="回到頁首">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M8 13V3M4 7l4-4 4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+
+    <!-- JavaScript：主要互動 + 表單（表單僅在聯絡頁生效） -->
+    <!-- 國際化：字典資料 + 切換邏輯（需在 main.js 之前載入） -->
+    <script src="js/i18n-data.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+  </body>
+</html>

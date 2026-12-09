@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     AppAIBio Lab — 團隊 people.html
+     說明：介紹實驗室主持人、研究興趣與目前開放的位置。
+          頭像以字母縮寫呈現，避免使用未經授權的真人相片。
+     ========================================================================== -->
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 標記 JS 可用；沒有這行時，進場動畫的初始隱藏不會生效（無 JS 時內容仍可見） -->
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#081C26" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>People — AppAIBio Lab</title>
+    <meta
+      name="description"
+      content="AppAIBio Lab 團隊介紹：主持人陳俊杰助理教授，研究興趣涵蓋人工智能、基因組學、多體學與農業健康。"
+    />
+
+    <!-- 2. 社群分享預覽（Open Graph）與標準網址 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AppAIBio Lab" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="People — AppAIBio Lab" />
+    <meta property="og:description" content="AppAIBio Lab 團隊介紹：主持人陳俊杰助理教授，研究興趣涵蓋人工智能、基因組學、多體學與農業健康。" />
+    <meta property="og:url" content="https://appaibio-sky-alina.netlify.app/people.html" />
+    <meta property="og:image" content="https://appaibio-sky-alina.netlify.app/images/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://appaibio-sky-alina.netlify.app/people.html" />
+
+    <!-- 3. 字體：改為自架（fonts/ 目錄），不再連 Google Fonts CDN；
+         @font-face 定義寫在 css/style.css 開頭 -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body class="page-people" data-page="people">
+    <a data-i18n="ui.skip" class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="AppAIBio Laboratory home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+              <path d="M8 2c0 5 8 5 8 10s-8 5-8 10" />
+              <path d="M16 2c0 5-8 5-8 10s8 5 8 10" />
+              <path d="M9.3 6h5.4M8.4 10h7.2M8.4 14h7.2M9.3 18h5.4" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>AppAIBio</strong>
+          </span>
+        </a>
+
+        <nav data-i18n-attr="aria-label:people.nav.nav-aria-label" class="nav" id="primaryNav" aria-label="主導覽">
+          <ul class="nav-list">
+            <li><a data-i18n="ui.nav.home" class="nav-link" data-page="home" href="index.html">Home</a></li>
+            <li><a data-i18n="ui.nav.about" class="nav-link" data-page="about" href="about.html">About</a></li>
+            <li><a data-i18n="ui.nav.research" class="nav-link" data-page="research" href="research.html">Research</a></li>
+            <li><a data-i18n="ui.nav.people" class="nav-link" data-page="people" href="people.html">People</a></li>
+            <li><a data-i18n="ui.nav.publications" class="nav-link" data-page="publications" href="publications.html">Publications</a></li>
+            <li><a data-i18n="ui.nav.news" class="nav-link" data-page="news" href="news.html">News</a></li>
+            <li><a data-i18n="ui.nav.join" class="nav-link" data-page="join" href="join.html">Contact</a></li>
+          </ul>
+          <a data-i18n="ui.cta.activities" class="btn btn--ghost nav-cta" href="activities.html">Academic Activities</a>
+        
+          <!-- 語言切換：繁 / EN。狀態存於 localStorage，並同步 <html lang> -->
+          <div class="lang-toggle" role="group" aria-label="語言切換 / Language">
+            <button type="button" class="lang-toggle__btn is-active" data-lang="zh-Hant" aria-pressed="true">繁</button>
+            <button type="button" class="lang-toggle__btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+
+        <button data-i18n-attr="aria-label:people.nav-toggle.button-aria-label"
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+          aria-label="開啟選單"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 頁首：團隊頁的定位說明 -->
+      <section class="page-header" aria-labelledby="pageTitle">
+        <div class="container">
+          <div class="page-header__inner">
+            <h1 data-i18n="people.pagetitle.h1" id="pageTitle">People</h1>
+            <p data-i18n="people.page-header-inner.p">
+              一個小而跨域的團隊：計算、生物與臨床視角在同一個房間裡對話。
+              我們相信好的研究問題，往往來自不同背景的人願意把話講清楚。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 主持人介紹 -->
+      <section class="section" aria-labelledby="piTitle">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p data-i18n="people.eyebrow.p" class="eyebrow">01 — Principal investigator</p>
+            <h2 data-i18n="people.section-title.h2" class="section-title" id="piTitle">實驗室主持人</h2>
+            <p data-i18n="people.section-lede.p" class="section-lede">
+              負責研究方向規劃、跨機構合作與學生指導。
+            </p>
+          </div>
+
+          <div class="pi-card" data-reveal>
+            <!-- 頭像以姓名縮寫呈現，維持視覺一致性且不涉及肖像授權 -->
+            <div data-i18n="people.pi-card-avatar.div" class="pi-card__avatar" aria-hidden="true">KC</div>
+
+            <div>
+              <h2 data-i18n="people.pi-card.h2">陳俊杰</h2>
+              <span data-i18n="people.pi-card-role.span" class="pi-card__role">Kenneth Chan · Assistant Professor</span>
+              <p data-i18n="people.pi-card.p">
+                澳門中西創新學院數字科技學院助理教授，AppAIBio Lab 主持人。
+                研究聚焦人工智能與基因組學的交叉應用，從 DNA 定序技術的演進出發，
+                探討機器學習如何改變基因科學的研究與應用模式，
+                並延伸至精準醫療、多體學整合與農業健康等場域。
+              </p>
+              <p data-i18n="people.pi-card.p-2" style="margin-top: 14px">
+                在校內外透過 AI 沙龍與跨境交流會推動跨學科對話，
+                主張「先問對問題，再選模型」——方法服務於問題，而不是相反。
+              </p>
+
+              <!-- 研究興趣標籤 -->
+              <ul data-i18n-attr="aria-label:people.pi-card-interests.ul-aria-label" class="pi-card__interests" aria-label="研究興趣">
+                <li data-i18n="people.tag.li" class="tag">AI &amp; machine learning</li>
+                <li data-i18n="people.tag.li-2" class="tag">Genomics</li>
+                <li data-i18n="people.tag.li-3" class="tag">Multi-omics</li>
+                <li data-i18n="people.tag.li-4" class="tag">Precision medicine</li>
+                <li data-i18n="people.tag.li-5" class="tag">Agricultural genomics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 團隊現況與開放位置 -->
+      <section class="section section--paper2" aria-labelledby="joinTitle">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p data-i18n="people.eyebrow.p-2" class="eyebrow">02 — Open positions</p>
+            <h2 data-i18n="people.section-title.h2-2" class="section-title" id="joinTitle">團隊現況與招募</h2>
+            <p data-i18n="people.section-lede.p-2" class="section-lede">
+              實驗室正逐步擴編。以下位置持續開放，歡迎主動聯絡；
+              我們更在意你解決問題的方式，而不是你已經會多少工具。
+            </p>
+          </div>
+
+          <div class="opening-grid">
+            <article class="opening" data-reveal>
+              <span data-i18n="people.opening-status.span" class="opening__status">Open · Full-time</span>
+              <h3 data-i18n="people.opening.h3">研究助理 Research Assistant</h3>
+              <p data-i18n="people.opening.p">
+                協助資料清理、模型訓練與實驗記錄。具 Python、Linux 基礎，
+                對生物資料有好奇心即可；有定序資料處理經驗者優先。
+              </p>
+            </article>
+
+            <article class="opening" data-reveal style="--delay: 0.08s">
+              <span data-i18n="people.opening-status.span-2" class="opening__status">Open · Internship</span>
+              <h3 data-i18n="people.opening.h3-2">資料科學實習生</h3>
+              <p data-i18n="people.opening.p-2">
+                參與視覺化、特徵工程與文獻整理，每週投入 8–12 小時。
+                適合資訊、統計、生醫相關科系在讀學生。
+              </p>
+            </article>
+
+            <article class="opening" data-reveal style="--delay: 0.16s">
+              <span data-i18n="people.opening-status.span-3" class="opening__status">Open · Collaboration</span>
+              <h3 data-i18n="people.opening.h3-3">訪問學者與合作夥伴</h3>
+              <p data-i18n="people.opening.p-3">
+                歡迎臨床、農業與產業端提出共同研究題目。
+                我們可以提供計算方法與分析流程，你提供場域與資料。
+              </p>
+            </article>
+          </div>
+
+          <p style="margin-top: 34px" data-reveal>
+            <a class="link-arrow" href="join.html">
+              <span data-i18n="people.cta-actions.span">Apply or say hello</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <!-- 工作方式：三個原則 -->
+      <section class="section" aria-labelledby="cultureTitle">
+        <div class="container about-grid">
+          <div class="about-copy" data-reveal>
+            <p data-i18n="people.eyebrow.p-3" class="eyebrow">03 — How we work</p>
+            <h2 data-i18n="people.section-title.h2-3" class="section-title" id="cultureTitle">我們怎麼工作</h2>
+            <p data-i18n="people.about-copy.p">
+              研究是一連串可以被檢查的決定。實驗室把「可重複」放在「漂亮」之前，
+              把「說清楚」放在「做很多」之前。
+            </p>
+            <p data-i18n="people.about-copy.p-2">
+              每週一次小組討論，每次由一位成員報告正在處理的卡點；
+              沒有進度也要說，因為卡住的地方通常最有價值。
+            </p>
+          </div>
+
+          <ul class="pillars" data-reveal style="--delay: 0.12s">
+            <li>
+              <span data-i18n="people.pillars-num.span" class="pillars__num">01</span>
+              <div>
+                <h3 data-i18n="people.pillars-title.h3" class="pillars__title">可重複優先</h3>
+                <p data-i18n="people.pillars-desc.p" class="pillars__desc">
+                  程式碼、環境與參數都要能被下一個人重跑一次，結果才有意義。
+                </p>
+              </div>
+            </li>
+            <li>
+              <span data-i18n="people.pillars-num.span-2" class="pillars__num">02</span>
+              <div>
+                <h3 data-i18n="people.pillars-title.h3-2" class="pillars__title">跨域對話</h3>
+                <p data-i18n="people.pillars-desc.p-2" class="pillars__desc">
+                  生物學家與工程師一起讀數據，避免模型解了一個沒人問的問題。
+                </p>
+              </div>
+            </li>
+            <li>
+              <span data-i18n="people.pillars-num.span-3" class="pillars__num">03</span>
+              <div>
+                <h3 data-i18n="people.pillars-title.h3-3" class="pillars__title">誠實呈現</h3>
+                <p data-i18n="people.pillars-desc.p-3" class="pillars__desc">
+                  不確定性、失敗的實驗與負面結果都會留下記錄，這是科學的一部分。
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 行動呼籲 -->
+      <section class="cta" aria-labelledby="ctaTitle">
+        <div class="cta__bg" aria-hidden="true"></div>
+        <div class="container">
+          <p data-i18n="people.eyebrow.p-4" class="eyebrow" style="justify-content: center">Join us</p>
+          <h2 data-i18n="people.cta-title.h2" class="cta__title" id="ctaTitle">Curiosity is the only prerequisite</h2>
+          <p data-i18n="people.cta-text.p" class="cta__text">
+            如果你正在找一個可以把程式、生物與臨床問題放在一起想的地方，寫封信給我們。
+          </p>
+          <div class="cta__actions">
+            <a data-i18n="people.btn.a-2" class="btn btn--light" href="join.html">Get in touch</a>
+            <a data-i18n="people.btn.a-3" class="btn btn--outline-light" href="research.html">Read our research</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>AppAIBio Lab</h3>
+            <p>
+              Laboratory of Applied AI &amp; Bioinformatics<br />
+              應用人工智能與生物信息實驗室<br />
+              澳門中西創新學院 Macau Millennium College
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.sitemap">Sitemap</h3>
+            <ul>
+              <li><a data-i18n="ui.nav.home" href="index.html">Home</a></li>
+              <li><a data-i18n="ui.nav.about" href="about.html">About</a></li>
+              <li><a data-i18n="ui.nav.research" href="research.html">Research</a></li>
+              <li><a data-i18n="ui.nav.people" href="people.html">People</a></li>
+              <li><a data-i18n="ui.nav.publications" href="publications.html">Publications</a></li>
+              <li><a data-i18n="ui.nav.news" href="news.html">News</a></li>
+              <li><a data-i18n="ui.nav.activities" href="activities.html">Activities</a></li>
+              <li><a data-i18n="ui.nav.join" href="join.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.research">Research</h3>
+            <ul>
+              <li><a data-i18n="people.footer-col.a-6" href="research.html#ai-genomics">AI for Genomics</a></li>
+              <li><a data-i18n="people.footer-col.a-7" href="research.html#multi-omics">Multi-omics</a></li>
+              <li><a data-i18n="people.footer-col.a-8" href="research.html#simulation">Molecular Simulation</a></li>
+              <li><a data-i18n="people.footer-col.a-9" href="research.html#agri-health">Agri-Health</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-col--contact">
+            <h3 data-i18n="ui.footer.contact">Contact</h3>
+            <ul>
+              <li><a href="mailto:appaibiommc@gmail.com">appaibiommc@gmail.com</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">GitHub</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">Twitter / X</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="people.footer-bottom.p">© <span id="year">2026</span> AppAIBio Lab. All rights reserved.</p>
+          <p data-i18n="people.footer-bottom.p-2">Laboratory of Applied AI &amp; Bioinformatics · Macau Millennium College</p>
+        </div>
+      </div>
+    </footer>
+
+    <button data-i18n-attr="aria-label:people.to-top.button-aria-label" class="to-top" id="toTop" type="button" aria-label="回到頁首">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M8 13V3M4 7l4-4 4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+
+    <!-- 國際化：字典資料 + 切換邏輯（需在 main.js 之前載入） -->
+    <script src="js/i18n-data.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+  </body>
+</html>

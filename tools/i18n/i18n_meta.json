@@ -1,0 +1,78 @@
+{
+ "zh-Hant": {
+  "home": {
+   "title": "AppAIBio Lab — 應用人工智能與生物信息實驗室",
+   "desc": "AppAIBio Lab（應用人工智能與生物信息實驗室）位於澳門中西創新學院，以計算建模、機器學習與科學模擬，推動多體學數據分析與農業健康應用。"
+  },
+  "about": {
+   "title": "實驗室簡介 — AppAIBio Lab",
+   "desc": "AppAIBio Lab 簡介：隸屬澳門中西創新學院數字科技學院，以應用人工智能與生物信息學兩條主軸，處理從基因序列到臨床與農業表型的真實問題。"
+  },
+  "research": {
+   "title": "研究方向 — AppAIBio Lab",
+   "desc": "AppAIBio Lab 的四個研究方向：基因組學人工智能、多體學整合、分子模擬與科學計算、農業健康基因組。"
+  },
+  "people": {
+   "title": "團隊 — AppAIBio Lab",
+   "desc": "AppAIBio Lab 團隊介紹：主持人陳俊杰助理教授，研究興趣涵蓋人工智能、基因組學、多體學與農業健康。"
+  },
+  "publications": {
+   "title": "論文成果 — AppAIBio Lab",
+   "desc": "AppAIBio Lab 的論文與演講紀錄：跨境智慧健康交流會、AI 沙龍系列，以及期刊論文清單的整理狀態與引用方式。"
+  },
+  "news": {
+   "title": "動態 — AppAIBio Lab",
+   "desc": "AppAIBio Lab 最新動態：首屆跨境智慧健康交流會、AI 沙龍系列與研究招募訊息。"
+  },
+  "activities": {
+   "title": "學術活動 — AppAIBio Lab",
+   "desc": "AppAIBio Lab 學術活動：跨境交流會、專題沙龍與工作坊的形式說明、已辦場次紀錄與參與方式。"
+  },
+  "join": {
+   "title": "聯絡我們 — AppAIBio Lab",
+   "desc": "聯絡 AppAIBio Lab：研究合作、研究生與實習申請、媒體採訪，或預約參觀實驗室。"
+  },
+  "404": {
+   "title": "找不到頁面 — AppAIBio Lab",
+   "desc": "這個網址沒有對應的頁面。回到 AppAIBio Lab 首頁，或前往研究方向總覽。"
+  }
+ },
+ "en": {
+  "home": {
+   "title": "AppAIBio Lab — Applied AI & Bioinformatics",
+   "desc": "AppAIBio Lab at Macau Millennium College applies computational modeling, machine learning and scientific simulation to multi-omics analysis and agri-health."
+  },
+  "about": {
+   "title": "About the Lab — AppAIBio Lab",
+   "desc": "About AppAIBio Lab: part of the Faculty of Digital Technology at Macau Millennium College, working on real problems from gene sequences to clinical and agricultural phenotypes."
+  },
+  "research": {
+   "title": "Research — AppAIBio Lab",
+   "desc": "Research areas at AppAIBio Lab: AI for genomics, multi-omics integration, molecular simulation and computing, and agri-health genomics."
+  },
+  "people": {
+   "title": "People — AppAIBio Lab",
+   "desc": "The AppAIBio Lab team, led by Assistant Professor Kenneth Chan, with interests spanning AI, genomics, multi-omics and agri-health."
+  },
+  "publications": {
+   "title": "Publications — AppAIBio Lab",
+   "desc": "Publications and talks from AppAIBio Lab: the Cross-border Smart Health Forum, the AI Salon series, and the status of the journal article list."
+  },
+  "news": {
+   "title": "News — AppAIBio Lab",
+   "desc": "Latest news from AppAIBio Lab: the inaugural Cross-border Smart Health Forum, the AI Salon series and open positions."
+  },
+  "activities": {
+   "title": "Academic Activities — AppAIBio Lab",
+   "desc": "Academic activities at AppAIBio Lab: cross-border forums, themed salons and workshops, with past sessions and how to take part."
+  },
+  "join": {
+   "title": "Join Us — AppAIBio Lab",
+   "desc": "Contact AppAIBio Lab: research collaboration, graduate and internship applications, media enquiries, or booking a lab visit."
+  },
+  "404": {
+   "title": "Page not found — AppAIBio Lab",
+   "desc": "That address does not match any page. Return to the AppAIBio Lab home page, or browse our research overview."
+  }
+ }
+}

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     AppAIBio Lab — 論文與演講 publications.html
+     說明：列出可公開查證的演講與交流紀錄，並說明論文清單的整理狀態。
+          原則：不以「投稿中／準備中」的題目充當已發表成果。
+     ========================================================================== -->
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 標記 JS 可用；沒有這行時，進場動畫的初始隱藏不會生效（無 JS 時內容仍可見） -->
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#081C26" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Publications — AppAIBio Lab</title>
+    <meta
+      name="description"
+      content="AppAIBio Lab 的論文與演講紀錄：跨境智慧健康交流會、AI 沙龍系列，以及期刊論文清單的整理狀態與引用方式。"
+    />
+
+    <!-- 2. 社群分享預覽（Open Graph）與標準網址 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AppAIBio Lab" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="Publications — AppAIBio Lab" />
+    <meta property="og:description" content="AppAIBio Lab 的論文與演講紀錄：跨境智慧健康交流會、AI 沙龍系列，以及期刊論文清單的整理狀態與引用方式。" />
+    <meta property="og:url" content="https://appaibio-sky-alina.netlify.app/publications.html" />
+    <meta property="og:image" content="https://appaibio-sky-alina.netlify.app/images/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://appaibio-sky-alina.netlify.app/publications.html" />
+
+    <!-- 3. 字體：改為自架（fonts/ 目錄），不再連 Google Fonts CDN；
+         @font-face 定義寫在 css/style.css 開頭 -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body class="page-publications" data-page="publications">
+    <a data-i18n="ui.skip" class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="AppAIBio Laboratory home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+              <path d="M8 2c0 5 8 5 8 10s-8 5-8 10" />
+              <path d="M16 2c0 5-8 5-8 10s8 5 8 10" />
+              <path d="M9.3 6h5.4M8.4 10h7.2M8.4 14h7.2M9.3 18h5.4" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>AppAIBio</strong>
+          </span>
+        </a>
+
+        <nav data-i18n-attr="aria-label:pub.nav.nav-aria-label" class="nav" id="primaryNav" aria-label="主導覽">
+          <ul class="nav-list">
+            <li><a data-i18n="ui.nav.home" class="nav-link" data-page="home" href="index.html">Home</a></li>
+            <li><a data-i18n="ui.nav.about" class="nav-link" data-page="about" href="about.html">About</a></li>
+            <li><a data-i18n="ui.nav.research" class="nav-link" data-page="research" href="research.html">Research</a></li>
+            <li><a data-i18n="ui.nav.people" class="nav-link" data-page="people" href="people.html">People</a></li>
+            <li><a data-i18n="ui.nav.publications" class="nav-link" data-page="publications" href="publications.html">Publications</a></li>
+            <li><a data-i18n="ui.nav.news" class="nav-link" data-page="news" href="news.html">News</a></li>
+            <li><a data-i18n="ui.nav.join" class="nav-link" data-page="join" href="join.html">Contact</a></li>
+          </ul>
+          <a data-i18n="ui.cta.activities" class="btn btn--ghost nav-cta" href="activities.html">Academic Activities</a>
+
+          <!-- 語言切換：繁 / EN。狀態存於 localStorage，並同步 <html lang> -->
+          <div class="lang-toggle" role="group" aria-label="語言切換 / Language">
+            <button type="button" class="lang-toggle__btn is-active" data-lang="zh-Hant" aria-pressed="true">繁</button>
+            <button type="button" class="lang-toggle__btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+
+        <button data-i18n-attr="aria-label:pub.nav-toggle.button-aria-label"
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+          aria-label="開啟選單"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 頁首 -->
+      <section class="page-header" aria-labelledby="pageTitle">
+        <div class="container">
+          <div class="page-header__inner">
+            <h1 data-i18n="pub.pagetitle.h1" id="pageTitle">Publications &amp; Talks</h1>
+            <p data-i18n="pub.page-header-inner.p">
+              把「已經公開發表或演講過的」與「仍在整理中的」分開列。
+              本頁只收錄可公開查證的紀錄，不把投稿中的題目寫成已發表成果。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 紀錄列表 -->
+      <section class="section">
+        <div class="container research-layout">
+          <!-- 側邊目錄：與研究方向頁同一套骨架，讓三條紀錄在寬螢幕也能一鍵跳轉 -->
+          <aside data-i18n-attr="aria-label:pub.page-aside.aside-aria-label" class="research-aside" aria-label="本頁目錄">
+            <h2 data-i18n="pub.page-aside.h2">On this page</h2>
+            <div class="aside-nav">
+              <a data-i18n="pub.page-aside.a" href="#forum-2026">2026 · 跨境智慧健康交流會</a>
+              <a data-i18n="pub.page-aside.a-2" href="#salon-8">2025 · 第八期 AI 沙龍</a>
+              <a data-i18n="pub.page-aside.a-3" href="#papers">論文與預印本</a>
+            </div>
+          </aside>
+
+          <div class="research-body">
+            <!-- ------------------------------------------------------------
+                 紀錄一：首屆跨境智慧健康交流會
+                 ------------------------------------------------------------ -->
+            <article class="research-block" id="forum-2026">
+              <div class="research-block__head">
+                <span data-i18n="pub.talk-num.span" class="research-block__num">2026.08.14</span>
+                <h2 data-i18n="pub.talk-head.h2">
+                  Inaugural Cross-border Smart Health Forum
+                  <span class="research-block__zh">首屆跨境智慧健康交流會（澳門）</span>
+                </h2>
+              </div>
+
+              <p data-i18n="pub.talk.p">
+                於澳門中西創新學院舉行，採線上與線下同步直播。學院院長仲偉合致開幕辭，
+                指出人工智能與大數據正重塑醫療與健康管理模式；五位嘉賓分別就植物泛基因組、
+                水稻分子育種、AI 手衛生監測、Long COVID 隊列研究與醫療大模型發表演講。
+              </p>
+
+              <p data-i18n="pub.talk-cite.p" class="pub-cite">
+                建議引用：Macau Millennium College. (2026, August 14).
+                <em>Inaugural Cross-border Smart Health Forum</em> [Forum]. Macao SAR, China.
+              </p>
+
+              <p>
+                <a class="link-arrow" href="news.html#forum-2026">
+                  <span data-i18n="pub.link-1">議程與講者紀錄</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </p>
+            </article>
+
+            <!-- ------------------------------------------------------------
+                 紀錄二：第八期 AI 沙龍
+                 ------------------------------------------------------------ -->
+            <article class="research-block" id="salon-8">
+              <div class="research-block__head">
+                <span data-i18n="pub.talk-num.span-2" class="research-block__num">2025.06.19</span>
+                <h2 data-i18n="pub.talk-head.h2-2">
+                  AI Salon #8 — AI Meets Genomics
+                  <span class="research-block__zh">第八期 AI 沙龍：從定序走向精準醫療</span>
+                </h2>
+              </div>
+
+              <p data-i18n="pub.talk.p-2">
+                由數字科技學院助理教授陳俊杰主講。內容從基因組學、蛋白質體學與代謝體學
+                等「多組學」概念出發，說明 DNA 定序技術的演進，以及機器學習如何改變
+                基因科學的研究模式；並以 AlphaFold、DeepVariant 與 AI 輔助藥物設計為例，
+                說明技術在臨床與農業的落點。
+              </p>
+
+              <p data-i18n="pub.talk-cite.p-2" class="pub-cite">
+                建議引用：Chan, K. (2025, June 19).
+                <em>AI meets genomics: From sequencing to precision medicine</em>
+                [Invited talk]. AI Salon #8, Macau Millennium College, Macao SAR, China.
+              </p>
+
+              <p>
+                <a class="link-arrow" href="news.html#salon-8">
+                  <span data-i18n="pub.link-2">講座內容整理</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </p>
+            </article>
+
+            <!-- ------------------------------------------------------------
+                 紀錄三：期刊論文狀態
+                 ------------------------------------------------------------ -->
+            <article class="research-block" id="papers">
+              <div class="research-block__head">
+                <span data-i18n="pub.talk-num.span-3" class="research-block__num">Status</span>
+                <h2 data-i18n="pub.talk-head.h2-3">
+                  Peer-reviewed articles
+                  <span class="research-block__zh">期刊與會議論文（整理中）</span>
+                </h2>
+              </div>
+
+              <p data-i18n="pub.papers.p">
+                實驗室的期刊論文清單仍在整理與 DOI 校對，完成後會在本頁逐條列出。
+                在那之前，本頁不列出任何未經同儕審查的題目——把「正在寫」說成「已發表」，
+                對讀者和作者都不是好事。
+              </p>
+
+              <table class="pub-matrix">
+                <caption data-i18n="pub.matrix-caption">表一：研究方向與成果形式（不代表已發表）</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" data-i18n="pub.matrix-th.1">研究方向</th>
+                    <th scope="col" data-i18n="pub.matrix-th.2">目前成果形式</th>
+                    <th scope="col" data-i18n="pub.matrix-th.3">可取得方式</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row" data-i18n="pub.matrix-r1-d">基因組學人工智能</th>
+                    <td data-label="目前成果形式" data-i18n-attr="data-label:pub.matrix-th.2" data-i18n="pub.matrix-r1-f">變異偵測與致病性排序的分析流程、模型可解釋性報告</td>
+                    <td data-label="可取得方式" data-i18n-attr="data-label:pub.matrix-th.3" data-i18n="pub.matrix-r1-a">應要求提供程式碼與流程說明</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="pub.matrix-r2-d">多體學整合</th>
+                    <td data-label="目前成果形式" data-i18n-attr="data-label:pub.matrix-th.2" data-i18n="pub.matrix-r2-f">批次校正與特徵選擇腳本、跨層次視覺化圖表</td>
+                    <td data-label="可取得方式" data-i18n-attr="data-label:pub.matrix-th.3" data-i18n="pub.matrix-r2-a">教學與合作交流中使用</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="pub.matrix-r3-d">分子模擬</th>
+                    <td data-label="目前成果形式" data-i18n-attr="data-label:pub.matrix-th.2" data-i18n="pub.matrix-r3-f">LAMMPS 輸入檔、構象採樣與自由能計算設定</td>
+                    <td data-label="可取得方式" data-i18n-attr="data-label:pub.matrix-th.3" data-i18n="pub.matrix-r3-a">實驗室內部使用，可提供參數說明</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="pub.matrix-r4-d">農業健康基因組</th>
+                    <td data-label="目前成果形式" data-i18n-attr="data-label:pub.matrix-th.2" data-i18n="pub.matrix-r4-f">資料整理規範、性狀欄位字典與影像前處理流程</td>
+                    <td data-label="可取得方式" data-i18n-attr="data-label:pub.matrix-th.3" data-i18n="pub.matrix-r4-a">與合作單位共用，需事先協議</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <p data-i18n="pub.papers.p-2" style="margin-top: 22px">
+                需要某個方向的預印本、技術報告或資料處理流程，歡迎直接來信索取；
+                我們會說明目前完成到哪一步、哪些結論還沒有把握。
+              </p>
+
+              <p>
+                <a class="btn btn--primary" href="join.html">
+                  <span data-i18n="pub.cta-1">索取預印本或技術報告</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>AppAIBio Lab</h3>
+            <p>
+              Laboratory of Applied AI &amp; Bioinformatics<br />
+              應用人工智能與生物信息實驗室<br />
+              澳門中西創新學院 Macau Millennium College
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.sitemap">Sitemap</h3>
+            <ul>
+              <li><a data-i18n="ui.nav.home" href="index.html">Home</a></li>
+              <li><a data-i18n="ui.nav.about" href="about.html">About</a></li>
+              <li><a data-i18n="ui.nav.research" href="research.html">Research</a></li>
+              <li><a data-i18n="ui.nav.people" href="people.html">People</a></li>
+              <li><a data-i18n="ui.nav.publications" href="publications.html">Publications</a></li>
+              <li><a data-i18n="ui.nav.news" href="news.html">News</a></li>
+              <li><a data-i18n="ui.nav.activities" href="activities.html">Activities</a></li>
+              <li><a data-i18n="ui.nav.join" href="join.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.research">Research</h3>
+            <ul>
+              <li><a data-i18n="pub.footer-col.a-6" href="research.html#ai-genomics">AI for Genomics</a></li>
+              <li><a data-i18n="pub.footer-col.a-7" href="research.html#multi-omics">Multi-omics</a></li>
+              <li><a data-i18n="pub.footer-col.a-8" href="research.html#simulation">Molecular Simulation</a></li>
+              <li><a data-i18n="pub.footer-col.a-9" href="research.html#agri-health">Agri-Health</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-col--contact">
+            <h3 data-i18n="ui.footer.contact">Contact</h3>
+            <ul>
+              <li><a href="mailto:appaibiommc@gmail.com">appaibiommc@gmail.com</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">GitHub</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">Twitter / X</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="pub.footer-bottom.p">© <span id="year">2026</span> AppAIBio Lab. All rights reserved.</p>
+          <p data-i18n="pub.footer-bottom.p-2">Laboratory of Applied AI &amp; Bioinformatics · Macau Millennium College</p>
+        </div>
+      </div>
+    </footer>
+
+    <button data-i18n-attr="aria-label:pub.to-top.button-aria-label" class="to-top" id="toTop" type="button" aria-label="回到頁首">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M8 13V3M4 7l4-4 4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+
+    <!-- 國際化：字典資料 + 切換邏輯（需在 main.js 之前載入） -->
+    <script src="js/i18n-data.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+  </body>
+</html>

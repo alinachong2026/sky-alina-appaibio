@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://appaibio-sky-alina.netlify.app/sitemap.xml

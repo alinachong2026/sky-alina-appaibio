@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     AppAIBio Lab — 聯絡我們 join.html
+     說明：本頁包含可實際運作的聯絡表單，整合 Netlify Forms。
+          表單以 name="join" 與 data-netlify="true" 標記，
+          部署到 Netlify 後即自動出現在後台 Forms 清單中。
+     ========================================================================== -->
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 標記 JS 可用；沒有這行時，進場動畫的初始隱藏不會生效（無 JS 時內容仍可見） -->
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#081C26" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join — AppAIBio Lab</title>
+    <meta
+      name="description"
+      content="聯絡 AppAIBio Lab：研究合作、研究生與實習申請、媒體採訪，或預約參觀實驗室。"
+    />
+
+    <!-- 2. 社群分享預覽（Open Graph）與標準網址 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AppAIBio Lab" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="Join — AppAIBio Lab" />
+    <meta property="og:description" content="聯絡 AppAIBio Lab：研究合作、研究生與實習申請、媒體採訪，或預約參觀實驗室。" />
+    <meta property="og:url" content="https://appaibio-sky-alina.netlify.app/join.html" />
+    <meta property="og:image" content="https://appaibio-sky-alina.netlify.app/images/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://appaibio-sky-alina.netlify.app/join.html" />
+
+    <!-- 3. 字體：改為自架（fonts/ 目錄），不再連 Google Fonts CDN；
+         @font-face 定義寫在 css/style.css 開頭 -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body class="page-join" data-page="join">
+    <a data-i18n="ui.skip" class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="AppAIBio Laboratory home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+              <path d="M8 2c0 5 8 5 8 10s-8 5-8 10" />
+              <path d="M16 2c0 5-8 5-8 10s8 5 8 10" />
+              <path d="M9.3 6h5.4M8.4 10h7.2M8.4 14h7.2M9.3 18h5.4" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>AppAIBio</strong>
+          </span>
+        </a>
+
+        <nav data-i18n-attr="aria-label:join.nav.nav-aria-label" class="nav" id="primaryNav" aria-label="主導覽">
+          <ul class="nav-list">
+            <li><a data-i18n="ui.nav.home" class="nav-link" data-page="home" href="index.html">Home</a></li>
+            <li><a data-i18n="ui.nav.about" class="nav-link" data-page="about" href="about.html">About</a></li>
+            <li><a data-i18n="ui.nav.research" class="nav-link" data-page="research" href="research.html">Research</a></li>
+            <li><a data-i18n="ui.nav.people" class="nav-link" data-page="people" href="people.html">People</a></li>
+            <li><a data-i18n="ui.nav.publications" class="nav-link" data-page="publications" href="publications.html">Publications</a></li>
+            <li><a data-i18n="ui.nav.news" class="nav-link" data-page="news" href="news.html">News</a></li>
+            <li><a data-i18n="ui.nav.join" class="nav-link" data-page="join" href="join.html">Contact</a></li>
+          </ul>
+          <a data-i18n="ui.cta.activities" class="btn btn--ghost nav-cta" href="activities.html">Academic Activities</a>
+        
+          <!-- 語言切換：繁 / EN。狀態存於 localStorage，並同步 <html lang> -->
+          <div class="lang-toggle" role="group" aria-label="語言切換 / Language">
+            <button type="button" class="lang-toggle__btn is-active" data-lang="zh-Hant" aria-pressed="true">繁</button>
+            <button type="button" class="lang-toggle__btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+
+        <button data-i18n-attr="aria-label:join.nav-toggle.button-aria-label"
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+          aria-label="開啟選單"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 頁首 -->
+      <section class="page-header" aria-labelledby="pageTitle">
+        <div class="container">
+          <div class="page-header__inner">
+            <h1 data-i18n="join.pagetitle.h1" id="pageTitle">Let’s talk</h1>
+            <p data-i18n="join.page-header-inner.p">
+              研究合作、研究生與實習申請、媒體採訪，或只是想看看實驗室長什麼樣子——
+              填寫下方表單，我們會在 2–3 個工作天內回覆。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 聯絡資訊 + 表單 -->
+      <section class="section">
+        <div class="container join-layout">
+          <!-- 左欄：聯絡方式與說明 -->
+          <div class="join-info" data-reveal>
+            <p data-i18n="join.eyebrow.p" class="eyebrow">01 — Contact details</p>
+            <h2 data-i18n="join.section-title.h2" class="section-title" style="font-size: clamp(1.5rem, 3vw, 2rem)">
+              實驗室聯絡方式
+            </h2>
+
+            <div class="join-info__item">
+              <span data-i18n="join.info-label.span" class="join-info__label">Affiliation</span>
+              <p data-i18n="join.info-value.p" class="join-info__value">
+                AppAIBio Lab（應用人工智能與生物信息實驗室）<br />
+                Faculty of Digital Technology<br />
+                Macau Millennium College（澳門中西創新學院）
+              </p>
+            </div>
+
+            <div class="join-info__item">
+              <span data-i18n="join.info-label.span-2" class="join-info__label">Location</span>
+              <p data-i18n="join.info-value.p-2" class="join-info__value">Macao SAR, China</p>
+            </div>
+
+            <div class="join-info__item">
+              <span data-i18n="join.info-label.span-3" class="join-info__label">Enquiries</span>
+              <p data-i18n="join.info-value.p-3" class="join-info__value">
+                請使用右側表單，我們會依主旨分派給對應成員。
+              </p>
+            </div>
+
+            <div class="join-info__item">
+              <span data-i18n="join.info-label.span-4" class="join-info__label">Response time</span>
+              <p data-i18n="join.info-value.p-4" class="join-info__value">2–3 working days</p>
+            </div>
+
+            <!-- 參觀資訊：以錨點 #visit 供頁尾連結使用 -->
+            <div class="join-info__item">
+              <span data-i18n="join.info-label.span-5" class="join-info__label">Visit</span>
+              <p data-i18n="join.info-value.p-5" class="join-info__value">
+                如需到訪實驗室，請先透過表單預約，我們會提供校園位置與到訪安排。
+              </p>
+            </div>
+          </div>
+
+          <!-- 右欄：Netlify Forms 表單 -->
+          <div class="form-card" data-reveal style="--delay: 0.1s">
+            <h2 data-i18n="join.section-title.h2-2" class="section-title" style="font-size: clamp(1.4rem, 2.6vw, 1.75rem)">
+              發送訊息
+            </h2>
+            <p data-i18n="join.section-lede.p" class="section-lede" style="margin-bottom: 26px; font-size: 0.92rem">
+              標示 <span style="color: #c2410c">*</span> 的欄位為必填。
+            </p>
+
+            <!--
+              表單重要屬性說明：
+              name="join"          → Netlify 後台顯示的表單名稱
+              method="POST"           → 以 POST 送出
+              data-netlify="true"     → 告訴 Netlify 這是需要收集的表單
+              netlify-honeypot="bot-field" → 防機器人用的誘餌欄位
+            -->
+            <form
+              id="joinForm"
+              name="join"
+              method="POST"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+            >
+              <!-- Netlify 需要這個隱藏欄位辨識表單名稱 -->
+              <input type="hidden" name="form-name" value="join" />
+
+              <!-- 防機器人誘餌：一般人看不到，機器人會填寫。
+                   欄位骨架留在 HTML，字典只放文字，切換語言時 input 不會被重建。 -->
+              <p hidden>
+                <label>
+                  <span data-i18n="join.form-note.label">不要填寫這個欄位：</span>
+                  <input type="text" name="bot-field" tabindex="-1" autocomplete="off" />
+                </label>
+              </p>
+
+              <div class="form-row">
+                <!-- 姓名 -->
+                <div class="field" data-field="name">
+                  <label data-i18n="join.field.label" for="name">姓名 / Name <span class="req">*</span></label>
+                  <input data-i18n-attr="placeholder:join.name.input-placeholder"
+                    type="text"
+                    id="name"
+                    aria-describedby="name-error"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="例如：陳大文"
+                    required
+                  />
+                  <p class="field__error" id="name-error" aria-live="polite"></p>
+                </div>
+
+                <!-- 電子郵件 -->
+                <div class="field" data-field="email">
+                  <label data-i18n="join.field.label-2" for="email">電子郵件 / Email <span class="req">*</span></label>
+                  <input data-i18n-attr="placeholder:join.email.input-placeholder"
+                    type="email"
+                    id="email"
+                    aria-describedby="email-error"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="name@example.com"
+                    required
+                  />
+                  <p class="field__error" id="email-error" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <!-- 機構（選填） -->
+                <div class="field" data-field="organisation">
+                  <label data-i18n="join.field.label-3" for="organisation">機構 / Organisation</label>
+                  <input data-i18n-attr="placeholder:join.organisation.input-placeholder"
+                    type="text"
+                    id="organisation"
+                    aria-describedby="organisation-error"
+                    name="organisation"
+                    autocomplete="organization"
+                    placeholder="學校、公司或研究單位"
+                  />
+                  <p class="field__error" id="organisation-error" aria-live="polite"></p>
+                </div>
+
+                <!-- 主旨（必選） -->
+                <div class="field" data-field="topic">
+                  <label data-i18n="join.field.label-4" for="topic">聯絡主旨 / Topic <span class="req">*</span></label>
+                  <select id="topic"
+                    aria-describedby="topic-error" name="topic" required>
+                    <option data-i18n="join.topic.option" value="">請選擇…</option>
+                    <option data-i18n="join.topic.option-2" value="research">研究合作 Research collaboration</option>
+                    <option data-i18n="join.topic.option-3" value="study">研究生／研究助理 Graduate &amp; RA</option>
+                    <option data-i18n="join.topic.option-4" value="internship">實習 Internship</option>
+                    <option data-i18n="join.topic.option-5" value="media">媒體採訪 Media</option>
+                    <option data-i18n="join.topic.option-6" value="other">其他 Other</option>
+                  </select>
+                  <p class="field__error" id="topic-error" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <!-- 訊息內容 -->
+              <div class="field" data-field="message">
+                <label data-i18n="join.field.label-5" for="message">訊息內容 / Message <span class="req">*</span></label>
+                <textarea data-i18n-attr="placeholder:join.message.textarea-placeholder"
+                  id="message"
+                    aria-describedby="message-error"
+                  name="message"
+                  rows="6"
+                  placeholder="簡述你的背景、想討論的問題，或希望合作的內容（至少 10 個字）。"
+                  required
+                ></textarea>
+                <p class="field__error" id="message-error" aria-live="polite"></p>
+              </div>
+
+              <!-- 送出按鈕：載入中由 form.js 切換文字與樣式 -->
+              <button class="btn btn--primary" type="submit" style="width: 100%">
+                <span data-i18n="join.btn.span">Send message</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <!-- 狀態訊息輸出區：由 form.js 填入成功或錯誤訊息 -->
+              <div class="form-status" id="formStatus" aria-live="polite"></div>
+
+              <p data-i18n="join.form-note.p" class="form-note">
+                送出後資料會儲存在 Netlify Forms 後台，僅用於回覆本次聯絡。
+                本表單以 AJAX 送出，不需要離開頁面。
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 給學生的說明區：降低來信門檻 -->
+      <section class="section section--paper2" aria-labelledby="studentsTitle">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p data-i18n="join.eyebrow.p-2" class="eyebrow">02 — For students</p>
+            <h2 data-i18n="join.section-title.h2-3" class="section-title" id="studentsTitle">寫信之前，你可以先準備</h2>
+            <p data-i18n="join.section-lede.p-2" class="section-lede">
+              我們不要求完美的履歷，但希望知道你想解決什麼問題。
+            </p>
+          </div>
+
+          <div class="opening-grid">
+            <article class="opening" data-reveal>
+              <span data-i18n="join.opening-status.span" class="opening__status">Step 01</span>
+              <h3 data-i18n="join.opening.h3">一句話說明動機</h3>
+              <p data-i18n="join.opening.p">
+                為什麼是這個實驗室、這個方向？具體比宏大更有說服力。
+              </p>
+            </article>
+            <article class="opening" data-reveal style="--delay: 0.08s">
+              <span data-i18n="join.opening-status.span-2" class="opening__status">Step 02</span>
+              <h3 data-i18n="join.opening.h3-2">附上一件作品</h3>
+              <p data-i18n="join.opening.p-2">
+                程式作業、數據分析報告、讀書筆記都可以；重點是你怎麼思考。
+              </p>
+            </article>
+            <article class="opening" data-reveal style="--delay: 0.16s">
+              <span data-i18n="join.opening-status.span-3" class="opening__status">Step 03</span>
+              <h3 data-i18n="join.opening.h3-3">說明可投入時間</h3>
+              <p data-i18n="join.opening.p-3">
+                學期間每週可投入的時數，會影響我們能安排的工作內容。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>AppAIBio Lab</h3>
+            <p>
+              Laboratory of Applied AI &amp; Bioinformatics<br />
+              應用人工智能與生物信息實驗室<br />
+              澳門中西創新學院 Macau Millennium College
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.sitemap">Sitemap</h3>
+            <ul>
+              <li><a data-i18n="ui.nav.home" href="index.html">Home</a></li>
+              <li><a data-i18n="ui.nav.about" href="about.html">About</a></li>
+              <li><a data-i18n="ui.nav.research" href="research.html">Research</a></li>
+              <li><a data-i18n="ui.nav.people" href="people.html">People</a></li>
+              <li><a data-i18n="ui.nav.publications" href="publications.html">Publications</a></li>
+              <li><a data-i18n="ui.nav.news" href="news.html">News</a></li>
+              <li><a data-i18n="ui.nav.activities" href="activities.html">Activities</a></li>
+              <li><a data-i18n="ui.nav.join" href="join.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.research">Research</h3>
+            <ul>
+              <li><a data-i18n="join.footer-col.a-6" href="research.html#ai-genomics">AI for Genomics</a></li>
+              <li><a data-i18n="join.footer-col.a-7" href="research.html#multi-omics">Multi-omics</a></li>
+              <li><a data-i18n="join.footer-col.a-8" href="research.html#simulation">Molecular Simulation</a></li>
+              <li><a data-i18n="join.footer-col.a-9" href="research.html#agri-health">Agri-Health</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-col--contact">
+            <h3 data-i18n="ui.footer.contact">Contact</h3>
+            <ul>
+              <li><a href="mailto:appaibiommc@gmail.com">appaibiommc@gmail.com</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">GitHub</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">Twitter / X</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="join.footer-bottom.p">© <span id="year">2026</span> AppAIBio Lab. All rights reserved.</p>
+          <p data-i18n="join.footer-bottom.p-2">Laboratory of Applied AI &amp; Bioinformatics · Macau Millennium College</p>
+        </div>
+      </div>
+    </footer>
+
+    <button data-i18n-attr="aria-label:join.to-top.button-aria-label" class="to-top" id="toTop" type="button" aria-label="回到頁首">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M8 13V3M4 7l4-4 4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+
+    <!-- 國際化：字典資料 + 切換邏輯（需在 main.js 之前載入） -->
+    <script src="js/i18n-data.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+  </body>
+</html>

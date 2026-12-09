@@ -1,0 +1,31 @@
+{
+  "name": "AppAIBio Lab — 應用人工智能與生物信息實驗室",
+  "short_name": "AppAIBio Lab",
+  "description": "澳門中西創新學院應用人工智能與生物信息實驗室官方網站。",
+  "lang": "zh-Hant",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#081C26",
+  "theme_color": "#081C26",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

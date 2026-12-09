@@ -1,0 +1,645 @@
+/* ==========================================================================
+   AppAIBio Lab — 響應式樣式表 responsive.css
+   說明：以「桌機優先」撰寫，再用 media query 逐級降階。
+        排列原則：由寬到窄排列（同一屬性後寫者勝出）；桌機專用層一律加
+        (min-width: 961px)，避免收緊規則漏進 ≤960 的抽屜樣式。
+        斷點規劃：
+        - 1300 / 1180 / 1140 / 1080（僅 ≥961px）：選單與 header 逐級收緊
+        - 1080px：平板橫向，雙欄開始收窄
+        - 960px ：平板直向，導覽列改為抽屜選單（重要斷點）
+        - 720px ：大手機，兩欄一律改單欄
+        - 480px ：小手機，細節微調
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. 寬桌機（≤1300px，僅 ≥961px 生效）
+   英文版選單字數較長，只收間距與選單字級，不動內文基準字級。
+   -------------------------------------------------------------------------- */
+@media (max-width: 1300px) and (min-width: 961px) {
+  .header-inner {
+    gap: 18px;
+  }
+
+  .nav {
+    gap: 24px;
+  }
+
+  .nav-list {
+    gap: 22px;
+  }
+
+  .nav-link {
+    font-size: 0.85rem;
+  }
+
+  .nav-cta {
+    padding: 9px 17px;
+    font-size: 0.82rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   1b. ≤1180px：再收一層
+   與 1 疊加，由寬到窄依序覆蓋，越窄越緊。
+   -------------------------------------------------------------------------- */
+@media (max-width: 1180px) and (min-width: 961px) {
+  .header-inner {
+    gap: 14px;
+  }
+
+  .nav {
+    gap: 14px;
+  }
+
+  .nav-list {
+    gap: 13px;
+  }
+
+  .nav-link {
+    font-size: 0.79rem;
+    letter-spacing: 0.01em;
+  }
+
+  .nav-cta {
+    padding: 8px 14px;
+    font-size: 0.78rem;
+  }
+
+  .lang-toggle__btn {
+    padding: 4px 8px;
+    font-size: 0.79rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   1c. ≤1140px：窄桌機收緊
+   英文版選單字數較長，收緊間距避免擠出 header。
+   -------------------------------------------------------------------------- */
+@media (max-width: 1140px) {
+  .header-inner {
+    gap: 16px;
+  }
+
+  .nav {
+    gap: 16px;
+  }
+
+  .nav-list {
+    gap: 14px;
+  }
+
+  .nav-link {
+    font-size: 0.78rem;
+  }
+
+  .nav-cta {
+    padding: 9px 16px;
+    font-size: 0.82rem;
+  }
+
+  .lang-toggle__btn {
+    padding: 5px 9px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   1d. 961–1080px：最窄桌機再收一層
+   英文 8 項選單在最窄的桌機寬度仍會超出 header，這一層再收一次。
+   -------------------------------------------------------------------------- */
+@media (max-width: 1080px) and (min-width: 961px) {
+  .header-inner {
+    gap: 10px;
+  }
+
+  .nav {
+    gap: 12px;
+  }
+
+  .nav-list {
+    gap: 11px;
+  }
+
+  .nav-link {
+    font-size: 0.74rem;
+    letter-spacing: 0;
+  }
+
+  .nav-cta {
+    padding: 8px 12px;
+    font-size: 0.74rem;
+  }
+
+  .lang-toggle__btn {
+    padding: 4px 7px;
+    font-size: 0.74rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   1e. 平板橫向（≤1080px）：版面間距
+   縮小區塊間距與卡片內距，內容仍維持雙欄。
+   -------------------------------------------------------------------------- */
+@media (max-width: 1080px) {
+  .hero__title {
+    font-size: clamp(2.3rem, 5.6vw, 3.6rem);
+  }
+
+  .news-item__link {
+    grid-template-columns: 112px 96px 1fr auto;
+    gap: 14px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1.2fr 1fr 1fr;
+  }
+
+  /* 第四欄（聯絡資訊）在平板時換到第二列，避免過度擁擠 */
+  .footer-col--contact {
+    grid-column: 1 / -1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. 平板直向（≤960px）：導覽列改為抽屜
+   這是本專案最重要的斷點：桌機水平選單 → 手機漢堡選單。
+   -------------------------------------------------------------------------- */
+@media (max-width: 960px) {
+  /* 平板以下回到 16px 基準，避免大標題在小螢幕佔掉整個首屏 */
+  html {
+    font-size: 16px;
+  }
+
+  /* 手機與平板直立不載入 hero 影片：省流量、省電，靜圖已能表達主題。
+     門檻與 main.js 的 matchMedia('(max-width: 960px)') 一致，
+     否則 CSS 雖隱藏、影片仍會下載 2.7 MB。 */
+  .hero__video {
+    display: none;
+  }
+
+  /* 2.1 顯示漢堡按鈕 */
+  .nav-toggle {
+    display: block;
+    z-index: 120;
+  }
+
+  /* 2.2 把導覽清單變成覆蓋全螢幕的抽屜
+     抽屜內容量（7 個選單 + CTA + 語言切換）在矮螢幕上可能超出，
+     因此允許內部捲動；overscroll-behavior 防止捲到底後帶動背景。 */
+  .nav {
+    position: fixed;
+    inset: 0;
+    z-index: 110;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0;
+    padding: 100px clamp(24px, 8vw, 60px) 60px;
+    background: var(--ink);
+    color: var(--white);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    /* 預設藏在畫面右側之外，開啟時滑入 */
+    transform: translateX(100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.5s var(--ease), opacity 0.4s var(--ease),
+      visibility 0.5s var(--ease);
+  }
+
+  .nav.is-open {
+    transform: translateX(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100%;
+  }
+
+  .nav-list li {
+    width: 100%;
+    border-bottom: 1px solid var(--line-dark);
+  }
+
+  /* 抽屜內的選單項目放大，符合手指點擊尺寸 */
+  .nav-link {
+    display: block;
+    width: 100%;
+    padding: 18px 0;
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    color: rgba(255, 255, 255, 0.86);
+  }
+
+  .nav-link::after {
+    display: none; /* 抽屜內不需要底線動畫 */
+  }
+
+  .nav-link.is-active {
+    color: var(--mint);
+  }
+
+  /* 首頁透明狀態下，抽屜開啟時仍要維持淺色文字 */
+  .site-header.is-transparent .nav.is-open .nav-link {
+    color: rgba(255, 255, 255, 0.86);
+  }
+
+  .nav-cta {
+    margin-top: 32px;
+    padding: 14px 28px;
+    border-color: rgba(255, 255, 255, 0.4);
+    color: var(--white);
+  }
+
+  .nav-cta:hover {
+    background: var(--white);
+    color: var(--ink);
+  }
+
+  /* 2.2.1 語言切換：收進抽屜底部，深色底改用白描邊 */
+  .lang-toggle {
+    margin: 26px 0 0;
+    border-color: rgba(255, 255, 255, 0.36);
+  }
+
+  .lang-toggle__btn {
+    padding: 7px 13px;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.82);
+  }
+
+  .lang-toggle__btn:hover {
+    color: var(--white);
+  }
+
+  .lang-toggle__btn.is-active,
+  .site-header.is-transparent .lang-toggle__btn.is-active {
+    background: var(--white);
+    color: var(--ink);
+  }
+
+  /* 2.2.2 矮螢幕（≤720px 高，如 360×640）：改由頂部排列並縮小間距，
+     避免六個選單加 CTA 被置中裁切 */
+  @media (max-height: 720px) {
+    .nav {
+      justify-content: flex-start;
+      padding: 78px clamp(24px, 8vw, 60px) 32px;
+    }
+
+    .nav-link {
+      padding: 10px 0;
+      font-size: 1.22rem;
+    }
+
+    .nav-cta {
+      margin-top: 16px;
+      padding: 11px 22px;
+    }
+
+    .nav .lang-toggle {
+      margin-top: 14px;
+    }
+  }
+
+  /* 2.3 預設深色：內頁 header 是白底，白線會看不見 */
+  .nav-toggle span {
+    background: var(--ink);
+  }
+
+  /* 2.4 只有深色底才轉白：首頁透明導覽、抽屜已開啟 */
+  .site-header.is-transparent .nav-toggle span,
+  .site-header.is-nav-open .nav-toggle span {
+    background: var(--white);
+  }
+
+  /* 2.5 版面由雙欄改為單欄 */
+  .about-grid,
+  .join-layout {
+    grid-template-columns: 1fr;
+  }
+
+  /* 研究頁在單欄時改 block：目錄列才能在整頁範圍內黏在導覽列下方 */
+  .research-layout {
+    display: block;
+  }
+
+  /* 手機目錄：改成黏在導覽列下方的橫向滑動列，
+     捲到任何位置都能直接跳章節，不必手動滑回頂部 */
+  .research-aside {
+    position: sticky;
+    top: 76px;
+    z-index: 60;
+    margin: 0 calc(-1 * clamp(20px, 2.6vw, 32px));
+    padding: 9px clamp(20px, 2.6vw, 32px) 9px;
+    background: rgba(251, 252, 251, 0.93);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .research-aside h2 {
+    display: none; /* 標題「本章目錄」在窄螢幕只佔高度，直接隱藏 */
+  }
+
+  .aside-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    border-left: 0;
+    padding-right: 8px; /* 最後一顆不貼邊，暗示可續滑 */
+  }
+
+  .aside-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .aside-nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    margin-left: 0;
+    padding: 8px 14px;
+    font-size: 0.82rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-pill);
+  }
+
+  /* 黏性目錄佔掉約 54px，錨點跳轉要多留這麼多，標題才不會被蓋住 */
+  .research-block {
+    scroll-margin-top: 148px;
+  }
+
+  .aside-nav a.is-active {
+    border-color: var(--teal);
+    background: rgba(13, 122, 114, 0.06);
+  }
+
+  .pi-card {
+    grid-template-columns: 180px 1fr;
+  }
+
+  .opening-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .news-item__link {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "date arrow"
+      "tag  arrow"
+      "title arrow";
+    row-gap: 6px;
+    padding: 22px 4px;
+  }
+
+  .news-item__date {
+    grid-area: date;
+  }
+  .news-item__tag {
+    grid-area: tag;
+  }
+  .news-item__title {
+    grid-area: title;
+  }
+  .news-item__arrow {
+    grid-area: arrow;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. 大手機（≤720px）
+   兩欄卡片、數據列、頁尾全部改單欄或雙欄。
+   -------------------------------------------------------------------------- */
+@media (max-width: 720px) {
+  /* 3.1 主視覺：縮短上下留白，標題改為較小級距 */
+  .hero {
+    min-height: 92svh;
+    padding: 120px 0 80px;
+  }
+
+  .hero__bg {
+    background-position: 68% center; /* 把視覺主體（螺旋）移到右側，避免被文字蓋住 */
+  }
+
+  .hero::after {
+    background: linear-gradient(
+      180deg,
+      rgba(8, 28, 38, 0.9) 0%,
+      rgba(8, 28, 38, 0.86) 55%,
+      rgba(8, 28, 38, 0.94) 100%
+    );
+  }
+
+  .hero__title {
+    font-size: clamp(2.05rem, 8.4vw, 2.9rem);
+  }
+
+  .hero__badge {
+    font-size: 0.64rem;
+    letter-spacing: 0.14em;
+  }
+
+  .hero__actions {
+    margin-bottom: 38px;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 100%; /* 按鈕在手機上佔滿寬度，方便點擊 */
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+
+  /* 3.2 卡片與清單改單欄 */
+  .card-grid,
+  .split-list,
+  .opening-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .card__body {
+    padding: 22px 20px 18px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat {
+    padding: 24px 20px;
+  }
+
+  /* 3.3 團隊負責人卡片：頭像改為較小尺寸並置中 */
+  .pi-card {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+
+  .pi-card__avatar {
+    width: 132px;
+    height: 132px;
+    font-size: 2.4rem;
+  }
+
+  /* 3.4 頁尾改為雙欄 */
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-col--contact {
+    grid-column: 1 / -1;
+  }
+
+  /* 3.5 內頁橫幅縮短 */
+  .page-header {
+    padding: 132px 0 48px;
+  }
+
+  .section {
+    padding: 56px 0;
+  }
+
+  .to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. 小手機（≤480px）
+   最後一輪微調：再縮字級與間距，確保 375px 寬度不溢出。
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  html {
+    font-size: 15.5px;
+  }
+
+  body {
+    font-size: 0.97rem;
+  }
+
+  .header-inner {
+    height: 66px;
+  }
+
+  .research-aside {
+    top: 66px;
+  }
+
+  .research-block {
+    scroll-margin-top: 138px;
+  }
+
+  .brand-text strong {
+    font-size: 0.98rem;
+  }
+
+  .hero__title {
+    font-size: 1.95rem;
+    line-height: 1.12;
+  }
+
+  .hero__lede {
+    font-size: 0.95rem;
+  }
+
+  .hero__quote {
+    font-size: 0.88rem;
+  }
+
+  .hero__meta {
+    font-size: 0.68rem;
+    gap: 10px 14px;
+  }
+
+  .hero__meta li {
+    gap: 14px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .stats {
+    grid-template-columns: 1fr; /* 極窄螢幕改為單欄，數字才有呼吸空間 */
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. 論文矩陣表（≤720px）
+   窄螢幕改為堆疊卡片，欄位名由 td 的 data-label 提供。
+   -------------------------------------------------------------------------- */
+@media (max-width: 720px) {
+  .pub-matrix thead {
+    display: none;
+  }
+
+  .pub-matrix,
+  .pub-matrix tbody,
+  .pub-matrix tr,
+  .pub-matrix th,
+  .pub-matrix td {
+    display: block;
+    width: auto;
+  }
+
+  .pub-matrix tr {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  /* 取消桌機的 24% 欄寬（.pub-matrix tbody th 的優先級較高，必須在此覆蓋） */
+  .pub-matrix tbody th,
+  .pub-matrix tbody td {
+    width: 100%;
+    padding: 0;
+    border-bottom: 0;
+  }
+
+  .pub-matrix caption {
+    display: block;
+    width: 100%;
+    padding: 0 0 10px;
+    font-size: 0.72rem;
+  }
+
+  .pub-matrix tbody th {
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+  }
+
+  .pub-matrix tbody td {
+    margin-top: 8px;
+  }
+
+  .pub-matrix tbody td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--teal);
+  }
+}

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     AppAIBio Lab — 學術活動 activities.html
+     說明：首頁第三顆按鈕「學術交流會」與導覽列右側 CTA「學術活動」都指向本頁。
+           本頁三段：活動形式 → 活動日誌 → 參與方式；
+           單場完整紀錄留在 news.html，同樣的內容不在兩處各寫一次。
+     ========================================================================== -->
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 標記 JS 可用；沒有這行時，進場動畫的初始隱藏不會生效（無 JS 時內容仍可見） -->
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#081C26" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Activities — AppAIBio Lab</title>
+    <meta
+      name="description"
+      content="AppAIBio Lab 學術活動：跨境交流會、專題沙龍與工作坊的形式說明、已辦場次紀錄與參與方式。"
+    />
+
+    <!-- 2. 社群分享預覽（Open Graph）與標準網址 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AppAIBio Lab" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="Activities — AppAIBio Lab" />
+    <meta property="og:description" content="AppAIBio Lab 學術活動：跨境交流會、專題沙龍與工作坊的形式說明、已辦場次紀錄與參與方式。" />
+    <meta property="og:url" content="https://appaibio-sky-alina.netlify.app/activities.html" />
+    <meta property="og:image" content="https://appaibio-sky-alina.netlify.app/images/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://appaibio-sky-alina.netlify.app/activities.html" />
+
+    <!-- 3. 字體：改為自架（fonts/ 目錄），不再連 Google Fonts CDN；
+         @font-face 定義寫在 css/style.css 開頭 -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body class="page-activities" data-page="activities">
+    <a data-i18n="ui.skip" class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="AppAIBio Laboratory home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+              <path d="M8 2c0 5 8 5 8 10s-8 5-8 10" />
+              <path d="M16 2c0 5-8 5-8 10s8 5 8 10" />
+              <path d="M9.3 6h5.4M8.4 10h7.2M8.4 14h7.2M9.3 18h5.4" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>AppAIBio</strong>
+          </span>
+        </a>
+
+        <nav data-i18n-attr="aria-label:act.nav.nav-aria-label" class="nav" id="primaryNav" aria-label="主導覽">
+          <ul class="nav-list">
+            <li><a data-i18n="ui.nav.home" class="nav-link" data-page="home" href="index.html">Home</a></li>
+            <li><a data-i18n="ui.nav.about" class="nav-link" data-page="about" href="about.html">About</a></li>
+            <li><a data-i18n="ui.nav.research" class="nav-link" data-page="research" href="research.html">Research</a></li>
+            <li><a data-i18n="ui.nav.people" class="nav-link" data-page="people" href="people.html">People</a></li>
+            <li><a data-i18n="ui.nav.publications" class="nav-link" data-page="publications" href="publications.html">Publications</a></li>
+            <li><a data-i18n="ui.nav.news" class="nav-link" data-page="news" href="news.html">News</a></li>
+            <li><a data-i18n="ui.nav.join" class="nav-link" data-page="join" href="join.html">Contact</a></li>
+          </ul>
+          <a data-i18n="ui.cta.activities" class="btn btn--ghost nav-cta" href="activities.html">Academic Activities</a>
+
+          <!-- 語言切換：繁 / EN。狀態存於 localStorage，並同步 <html lang> -->
+          <div class="lang-toggle" role="group" aria-label="語言切換 / Language">
+            <button type="button" class="lang-toggle__btn is-active" data-lang="zh-Hant" aria-pressed="true">繁</button>
+            <button type="button" class="lang-toggle__btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+
+        <button data-i18n-attr="aria-label:act.nav-toggle.button-aria-label"
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+          aria-label="開啟選單"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 頁首 -->
+      <section class="page-header" aria-labelledby="pageTitle">
+        <div class="container">
+          <div class="page-header__inner">
+            <h1 data-i18n="act.pagetitle.h1" id="pageTitle">Academic Activities</h1>
+            <p data-i18n="act.page-header-inner.p">
+              交流會、專題沙龍與工作坊。我們把活動當成研究的一部分——
+              讓不同背景的人在同一個問題上多停留一會兒。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 一、活動形式 -->
+      <section class="section" aria-labelledby="formatsTitle">
+        <div class="container about-grid">
+          <div data-reveal>
+            <p data-i18n="act.eyebrow.p" class="eyebrow">01 — 活動形式</p>
+            <h2 data-i18n="act.section-title.h2" class="section-title" id="formatsTitle">
+              三種活動形式
+            </h2>
+          </div>
+
+          <div data-reveal style="--delay: 0.08s">
+            <p data-i18n="act.section-lede.p" class="section-lede">
+              形式不同，目的相同：讓方法被追問、讓結果被檢驗，
+              讓原本不屬於同一個領域的人有機會對話。
+            </p>
+
+            <ul class="pillars">
+              <li>
+                <span data-i18n="act.pillars-num.span" class="pillars__num">01</span>
+                <div>
+                  <h3 data-i18n="act.pillars-title.h3" class="pillars__title">跨境交流會</h3>
+                  <p data-i18n="act.pillars-desc.p" class="pillars__desc">
+                    以半天為單位，邀集粵港澳大灣區與海外的研究者，
+                    把植物基因組、臨床數據與醫療大模型放進同一份議程。
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span data-i18n="act.pillars-num.span-2" class="pillars__num">02</span>
+                <div>
+                  <h3 data-i18n="act.pillars-title.h3-2" class="pillars__title">專題沙龍</h3>
+                  <p data-i18n="act.pillars-desc.p-2" class="pillars__desc">
+                    一次一個題目，一小時為限：講者先講二十分鐘，
+                    其餘時間留給追問——沙龍的價值通常在後半段。
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span data-i18n="act.pillars-num.span-3" class="pillars__num">03</span>
+                <div>
+                  <h3 data-i18n="act.pillars-title.h3-3" class="pillars__title">工作坊</h3>
+                  <p data-i18n="act.pillars-desc.p-3" class="pillars__desc">
+                    動手為主，從資料清理到模型訓練：帶著自己的筆電來，
+                    離開時帶走一份能重跑的流程。
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 二、活動日誌 -->
+      <section class="section section--paper2" aria-labelledby="logTitle">
+        <div class="container">
+          <div class="research-body" style="max-width: 900px">
+            <p data-i18n="act.eyebrow.p-2" class="eyebrow">02 — 活動日誌</p>
+            <h2 data-i18n="act.section-title.h2-2" class="section-title" id="logTitle" style="margin-bottom: 12px">
+              已辦場次與現場紀錄
+            </h2>
+            <p data-i18n="act.section-lede.p-2" class="section-lede" style="margin-bottom: 40px">
+              每一場都可以回溯到動態頁的完整紀錄；後續場次會先公告於動態頁。
+            </p>
+
+            <article class="research-block">
+              <div class="research-block__head">
+                <span data-i18n="act.research-block-num.span" class="research-block__num">2026.08.14</span>
+                <h2 data-i18n="act.research-block-head.h2">
+                  Inaugural Cross-border Smart Health Forum
+                  <span class="research-block__zh">首屆跨境智慧健康交流會</span>
+                </h2>
+              </div>
+              <p data-i18n="act.research-block.p">
+                於中西創新學院舉行，線上與線下同步。五位嘉賓分別談植物泛基因組、
+                水稻分子育種、AI 手衛生監測、Long COVID 隊列研究與醫療大模型。
+              </p>
+              <p>
+                <a class="link-arrow" href="news.html#forum-2026">
+                  <span data-i18n="act.link-arrow.span">看完整紀錄</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </p>
+            </article>
+
+            <article class="research-block">
+              <div class="research-block__head">
+                <span data-i18n="act.research-block-num.span-2" class="research-block__num">2025.06.19</span>
+                <h2 data-i18n="act.research-block-head.h2-2">
+                  AI Salon #8 — AI Meets Genomics
+                  <span class="research-block__zh">第八期 AI 沙龍：AI 結合基因組學</span>
+                </h2>
+              </div>
+              <p data-i18n="act.research-block.p-2">
+                由數字科技學院助理教授陳俊杰主講，從多組學概念出發，
+                說明定序技術的演進，以及機器學習如何改變基因科學的研究模式。
+              </p>
+              <p>
+                <a class="link-arrow" href="news.html#salon-8">
+                  <span data-i18n="act.link-arrow.span-2">看完整紀錄</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </p>
+            </article>
+
+            <article class="research-block" style="border-bottom: 0; padding-bottom: 0; margin-bottom: 0">
+              <div class="research-block__head">
+                <span data-i18n="act.research-block-num.span-3" class="research-block__num">Rolling</span>
+                <h2 data-i18n="act.research-block-head.h2-3">
+                  Open Call — Research Assistants &amp; Interns
+                  <span class="research-block__zh">研究助理與實習生持續招募</span>
+                </h2>
+              </div>
+              <p data-i18n="act.research-block.p-3">
+                活動之外，實驗室全年接受研究助理與實習生加入，
+                參與資料清理、模型訓練與視覺化；不預設工具基礎，但要求把流程記錄下來。
+              </p>
+              <p>
+                <a class="link-arrow" href="news.html#open-call">
+                  <span data-i18n="act.link-arrow.span-3">看完整紀錄</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 三、參與與合作 -->
+      <section class="section" aria-labelledby="joinTitle">
+        <div class="container about-grid">
+          <div data-reveal>
+            <p data-i18n="act.eyebrow.p-3" class="eyebrow">03 — 參與與合作</p>
+            <h2 data-i18n="act.section-title.h2-3" class="section-title" id="joinTitle">
+              帶一個題目來，<br />或只是來聽
+            </h2>
+          </div>
+
+          <div data-reveal style="--delay: 0.08s">
+            <p data-i18n="act.section-lede.p-3" class="section-lede">
+              想協辦一場活動、帶一個題目來討論，或只是想知道下一次是什麼時候——
+              都可以從一封信開始。
+            </p>
+            <div class="hero__actions" style="margin-bottom: 0">
+              <a class="btn btn--primary" href="join.html">
+                <span data-i18n="act.cta-actions.span">聯絡實驗室</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a data-i18n="act.cta-actions.span-2" class="btn btn--ghost" href="news.html">看最新動態</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>AppAIBio Lab</h3>
+            <p>
+              Laboratory of Applied AI &amp; Bioinformatics<br />
+              應用人工智能與生物信息實驗室<br />
+              澳門中西創新學院 Macau Millennium College
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.sitemap">Sitemap</h3>
+            <ul>
+              <li><a data-i18n="ui.nav.home" href="index.html">Home</a></li>
+              <li><a data-i18n="ui.nav.about" href="about.html">About</a></li>
+              <li><a data-i18n="ui.nav.research" href="research.html">Research</a></li>
+              <li><a data-i18n="ui.nav.people" href="people.html">People</a></li>
+              <li><a data-i18n="ui.nav.publications" href="publications.html">Publications</a></li>
+              <li><a data-i18n="ui.nav.news" href="news.html">News</a></li>
+              <li><a data-i18n="ui.nav.activities" href="activities.html">Activities</a></li>
+              <li><a data-i18n="ui.nav.join" href="join.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.research">Research</h3>
+            <ul>
+              <li><a data-i18n="act.footer-col.a-6" href="research.html#ai-genomics">AI for Genomics</a></li>
+              <li><a data-i18n="act.footer-col.a-7" href="research.html#multi-omics">Multi-omics</a></li>
+              <li><a data-i18n="act.footer-col.a-8" href="research.html#simulation">Molecular Simulation</a></li>
+              <li><a data-i18n="act.footer-col.a-9" href="research.html#agri-health">Agri-Health</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-col--contact">
+            <h3 data-i18n="ui.footer.contact">Contact</h3>
+            <ul>
+              <li><a href="mailto:appaibiommc@gmail.com">appaibiommc@gmail.com</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">GitHub</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">Twitter / X</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="act.footer-bottom.p">© <span id="year">2026</span> AppAIBio Lab. All rights reserved.</p>
+          <p data-i18n="act.footer-bottom.p-2">Laboratory of Applied AI &amp; Bioinformatics · Macau Millennium College</p>
+        </div>
+      </div>
+    </footer>
+
+    <button data-i18n-attr="aria-label:act.to-top.button-aria-label" class="to-top" id="toTop" type="button" aria-label="回到頁首">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M8 13V3M4 7l4-4 4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+
+    <!-- 國際化：字典資料 + 切換邏輯（需在 main.js 之前載入） -->
+    <script src="js/i18n-data.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

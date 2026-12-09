@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     AppAIBio Lab — 實驗室簡介 about.html
+     說明：對應原站導覽的「#about 簡介」；說明定位、計算基礎、研究方向索引與大事記。
+     ========================================================================== -->
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 標記 JS 可用；沒有這行時，進場動畫的初始隱藏不會生效（無 JS 時內容仍可見） -->
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#081C26" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>實驗室簡介 — AppAIBio Lab</title>
+    <meta
+      name="description"
+      content="AppAIBio Lab 簡介：隸屬澳門中西創新學院數字科技學院，以應用人工智能與生物信息學兩條主軸，處理從基因序列到臨床與農業表型的真實問題。"
+    />
+
+    <!-- 2. 社群分享預覽（Open Graph）與標準網址 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AppAIBio Lab" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="實驗室簡介 — AppAIBio Lab" />
+    <meta property="og:description" content="AppAIBio Lab 簡介：隸屬澳門中西創新學院數字科技學院，以應用人工智能與生物信息學兩條主軸，處理從基因序列到臨床與農業表型的真實問題。" />
+    <meta property="og:url" content="https://appaibio-sky-alina.netlify.app/about.html" />
+    <meta property="og:image" content="https://appaibio-sky-alina.netlify.app/images/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://appaibio-sky-alina.netlify.app/about.html" />
+
+    <!-- 3. 字體：改為自架（fonts/ 目錄），不再連 Google Fonts CDN；
+         @font-face 定義寫在 css/style.css 開頭 -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body class="page-about" data-page="about">
+    <a data-i18n="ui.skip" class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="AppAIBio Laboratory home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+              <path d="M8 2c0 5 8 5 8 10s-8 5-8 10" />
+              <path d="M16 2c0 5-8 5-8 10s8 5 8 10" />
+              <path d="M9.3 6h5.4M8.4 10h7.2M8.4 14h7.2M9.3 18h5.4" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>AppAIBio</strong>
+          </span>
+        </a>
+
+        <nav data-i18n-attr="aria-label:about.nav.nav-aria-label" class="nav" id="primaryNav" aria-label="主導覽">
+          <ul class="nav-list">
+            <li><a data-i18n="ui.nav.home" class="nav-link" data-page="home" href="index.html">Home</a></li>
+            <li><a data-i18n="ui.nav.about" class="nav-link" data-page="about" href="about.html">About</a></li>
+            <li><a data-i18n="ui.nav.research" class="nav-link" data-page="research" href="research.html">Research</a></li>
+            <li><a data-i18n="ui.nav.people" class="nav-link" data-page="people" href="people.html">People</a></li>
+            <li><a data-i18n="ui.nav.publications" class="nav-link" data-page="publications" href="publications.html">Publications</a></li>
+            <li><a data-i18n="ui.nav.news" class="nav-link" data-page="news" href="news.html">News</a></li>
+            <li><a data-i18n="ui.nav.join" class="nav-link" data-page="join" href="join.html">Contact</a></li>
+          </ul>
+          <a data-i18n="ui.cta.activities" class="btn btn--ghost nav-cta" href="activities.html">Academic Activities</a>
+
+          <!-- 語言切換：繁 / EN。狀態存於 localStorage，並同步 <html lang> -->
+          <div class="lang-toggle" role="group" aria-label="語言切換 / Language">
+            <button type="button" class="lang-toggle__btn is-active" data-lang="zh-Hant" aria-pressed="true">繁</button>
+            <button type="button" class="lang-toggle__btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+
+        <button data-i18n-attr="aria-label:about.nav-toggle.button-aria-label"
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+          aria-label="開啟選單"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 頁首 -->
+      <section class="page-header" aria-labelledby="pageTitle">
+        <div class="container">
+          <div class="page-header__inner">
+            <h1 data-i18n="about.pagetitle.h1" id="pageTitle">實驗室簡介</h1>
+            <p data-i18n="about.page-header-inner.p">
+              一個把計算方法帶進生命科學的實驗室：從基因序列到臨床與農業表型，
+              我們用模型回答可以被檢驗的問題。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 一、我們是誰 -->
+      <section class="section" aria-labelledby="whoTitle">
+        <div class="container">
+          <div class="about-grid">
+            <div data-reveal>
+              <p data-i18n="about.eyebrow.p" class="eyebrow">01 — 我們是誰</p>
+              <h2 data-i18n="about.who-title.h2" class="section-title" id="whoTitle">兩條主軸，一個問題意識</h2>
+            </div>
+
+            <div class="about-copy" data-reveal style="--delay: 0.08s">
+              <p data-i18n="about.who.p">
+                AppAIBio Lab 隸屬於澳門中西創新學院（Macau Millennium College）數字科技學院，
+                以「應用人工智能」與「生物信息學」為兩條主軸。前者關心模型能不能解決問題，
+                後者關心病學問題能不能被資料描述清楚——兩者交會的地方，就是我們日常工作的地方。
+              </p>
+              <p data-i18n="about.who.p-2">
+                實驗室以粵港澳大灣區為基地，透過交流會、聯合研究與課程教學，把方法論帶到真實場域。
+                我們不追求把每一件事都做成產品，而是確保每一個模型都能回到一個具體的
+                生物學或臨床問題。
+              </p>
+
+              <!-- 關鍵詞：以標籤呈現機構、設備與工具鏈 -->
+              <ul class="about-facts">
+                <li data-i18n="about.chip.li" class="chip">澳門中西創新學院</li>
+                <li data-i18n="about.chip.li-2" class="chip">數字科技學院</li>
+                <li data-i18n="about.chip.li-3" class="chip">多 GPU 工作站</li>
+                <li data-i18n="about.chip.li-4" class="chip">PyTorch · CUDA · LAMMPS</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 二、計算基礎 -->
+      <section class="section section--paper2" aria-labelledby="computeTitle">
+        <div class="container">
+          <p data-i18n="about.eyebrow.p-2" class="eyebrow">02 — 計算基礎</p>
+          <h2 data-i18n="about.compute-title.h2" class="section-title" id="computeTitle">核心計算能力</h2>
+          <p data-i18n="about.compute-lede.p" class="section-lede">
+            研究方法能否落地，取決於背後的計算基礎。三個環節缺一不可。
+          </p>
+
+          <ul class="pillars" data-reveal style="--delay: 0.1s">
+            <li>
+              <span data-i18n="about.pillars-num.span" class="pillars__num">01</span>
+              <div>
+                <h3 data-i18n="about.pillars-title.h3" class="pillars__title">算力</h3>
+                <p data-i18n="about.pillars-desc.p" class="pillars__desc">
+                  多 GPU 工作站配合雲端資源，支撐分子動力學、構象採樣與大規模序列分析。
+                </p>
+              </div>
+            </li>
+            <li>
+              <span data-i18n="about.pillars-num.span-2" class="pillars__num">02</span>
+              <div>
+                <h3 data-i18n="about.pillars-title.h3-2" class="pillars__title">工具鏈</h3>
+                <p data-i18n="about.pillars-desc.p-2" class="pillars__desc">
+                  從資料前處理、模型訓練到模擬執行，以版本控制與環境描述檔管理每一步。
+                </p>
+              </div>
+            </li>
+            <li>
+              <span data-i18n="about.pillars-num.span-3" class="pillars__num">03</span>
+              <div>
+                <h3 data-i18n="about.pillars-title.h3-3" class="pillars__title">可重複</h3>
+                <p data-i18n="about.pillars-desc.p-3" class="pillars__desc">
+                  同一份資料在任何一台機器上都能得到相同結果——這是我們對「結果」的最低要求。
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 三、研究方向索引 -->
+      <section class="section" aria-labelledby="areasTitle">
+        <div class="container">
+          <div class="research-body" style="max-width: 860px">
+            <article class="research-block">
+              <div class="research-block__head">
+                <span data-i18n="about.areas-num.span" class="research-block__num">03</span>
+                <h2 data-i18n="about.areas-title.h2" id="areasTitle">研究方向一覽</h2>
+              </div>
+              <p data-i18n="about.areas.p">
+                四條研究線彼此扣連：從序列到結構、從模型到場域。點進去可以看到每一條線的
+                問題意識、方法與應用場域。
+              </p>
+
+              <div class="split-list">
+                <div>
+                  <h3 data-i18n="about.areas-h3.h3">AI for Genomics × Multi-omics</h3>
+                  <ul>
+                    <li><a data-i18n="about.areas-link.a" class="link-arrow" href="research.html#ai-genomics">基因組學人工智能</a></li>
+                    <li><a data-i18n="about.areas-link.a-2" class="link-arrow" href="research.html#multi-omics">多體學整合</a></li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 data-i18n="about.areas-h3.h3-2">Simulation × Agri-Health</h3>
+                  <ul>
+                    <li><a data-i18n="about.areas-link.a-3" class="link-arrow" href="research.html#simulation">分子模擬與科學計算</a></li>
+                    <li><a data-i18n="about.areas-link.a-4" class="link-arrow" href="research.html#agri-health">農業健康基因組</a></li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- 四、大事記 -->
+            <article class="research-block" id="milestones">
+              <div class="research-block__head">
+                <span data-i18n="about.mile-num.span" class="research-block__num">04</span>
+                <h2 data-i18n="about.mile-title.h2">大事記</h2>
+              </div>
+
+              <p data-i18n="about.mile.p">
+                以下是可公開查證的節點。活動紀錄與議程細節放在「動態」頁。
+              </p>
+
+              <div class="split-list">
+                <div>
+                  <h3 data-i18n="about.mile-h3.h3">2025.06.19</h3>
+                  <ul>
+                    <li data-i18n="about.mile.li">第八期 AI 沙龍：AI 結合基因組學，由陳俊杰助理教授主講</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 data-i18n="about.mile-h3.h3-2">2026.08.14</h3>
+                  <ul>
+                    <li data-i18n="about.mile.li-2">首屆跨境智慧健康交流會於中西創新學院舉行，五位嘉賓分享</li>
+                  </ul>
+                </div>
+              </div>
+
+              <p style="margin-top: 22px">
+                <a data-i18n="about.mile-link.a" class="link-arrow" href="news.html">看完整動態</a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 行動呼籲 -->
+      <section class="cta" aria-labelledby="ctaTitle">
+        <div class="cta__bg" aria-hidden="true"></div>
+        <div class="container">
+          <p data-i18n="about.eyebrow.p-3" class="eyebrow" style="justify-content: center">下一步</p>
+          <h2 data-i18n="about.cta-title.h2" class="cta__title" id="ctaTitle">想先聊聊你的問題嗎？</h2>
+          <p data-i18n="about.cta-text.p" class="cta__text">
+            不管是一個資料集、一個假設，還是一個還沒想清楚的疑問，都可以從一封信開始。
+          </p>
+          <div class="cta__actions">
+            <a data-i18n="about.cta-actions.a" class="btn btn--light" href="join.html">聯絡實驗室</a>
+            <a data-i18n="about.cta-actions.a-2" class="btn btn--outline-light" href="research.html">看研究方向</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>AppAIBio Lab</h3>
+            <p>
+              Laboratory of Applied AI &amp; Bioinformatics<br />
+              應用人工智能與生物信息實驗室<br />
+              澳門中西創新學院 Macau Millennium College
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.sitemap">Sitemap</h3>
+            <ul>
+              <li><a data-i18n="ui.nav.home" href="index.html">Home</a></li>
+              <li><a data-i18n="ui.nav.about" href="about.html">About</a></li>
+              <li><a data-i18n="ui.nav.research" href="research.html">Research</a></li>
+              <li><a data-i18n="ui.nav.people" href="people.html">People</a></li>
+              <li><a data-i18n="ui.nav.publications" href="publications.html">Publications</a></li>
+              <li><a data-i18n="ui.nav.news" href="news.html">News</a></li>
+              <li><a data-i18n="ui.nav.activities" href="activities.html">Activities</a></li>
+              <li><a data-i18n="ui.nav.join" href="join.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="ui.footer.research">Research</h3>
+            <ul>
+              <li><a data-i18n="about.footer-col.a-6" href="research.html#ai-genomics">AI 基因組學</a></li>
+              <li><a data-i18n="about.footer-col.a-7" href="research.html#multi-omics">多體學整合</a></li>
+              <li><a data-i18n="about.footer-col.a-8" href="research.html#simulation">分子模擬</a></li>
+              <li><a data-i18n="about.footer-col.a-9" href="research.html#agri-health">農業健康</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-col--contact">
+            <h3 data-i18n="ui.footer.contact">Contact</h3>
+            <ul>
+              <li><a href="mailto:appaibiommc@gmail.com">appaibiommc@gmail.com</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">GitHub</a></li>
+              <li><a href="#" data-placeholder="true" aria-disabled="true" tabindex="-1">Twitter / X</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="about.footer-bottom.p">© <span id="year">2026</span> AppAIBio Lab. 版權所有。</p>
+          <p data-i18n="about.footer-bottom.p-2">應用人工智能與生物信息實驗室　·　澳門中西創新學院</p>
+        </div>
+      </div>
+    </footer>
+
+    <button data-i18n-attr="aria-label:about.to-top.button-aria-label" class="to-top" id="toTop" type="button" aria-label="回到頁首">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M8 13V3M4 7l4-4 4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+
+    <!-- 國際化：字典資料 + 切換邏輯（需在 main.js 之前載入） -->
+    <script src="js/i18n-data.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+  </body>
+</html>

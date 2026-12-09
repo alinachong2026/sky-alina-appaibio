@@ -1,0 +1,22 @@
+# Netlify 回應標頭
+# 說明：只放「對所有頁面都安全」的保守設定，避免上線後擋掉字體或表單。
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+
+# 靜態資源一日／一週快取；刻意不加 immutable，
+# 這樣改版後檔名不變也能即時更新（本專案沒有檔案指紋機制）。
+/css/*
+  Cache-Control: public, max-age=86400
+
+/js/*
+  Cache-Control: public, max-age=86400
+
+/images/*
+  Cache-Control: public, max-age=604800
+
+/fonts/*
+  Cache-Control: public, max-age=604800

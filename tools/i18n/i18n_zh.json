@@ -1,0 +1,2122 @@
+[
+ {
+  "key": "home.hero-title.h1",
+  "zh": "應用人工智能與<br /><em>生物信息實驗室</em>"
+ },
+ {
+  "key": "home.hero-lede.p",
+  "zh": "計算建模、機器學習與科學仿真，聚焦多體學數據分析與農業健康應用。"
+ },
+ {
+  "key": "home.hero-quote.p",
+  "zh": "“Bridging AI Innovation and Life Sciences: From Multi-omics to Agri-Health.”"
+ },
+ {
+  "key": "home.hero-meta.li",
+  "zh": "高效能科學計算"
+ },
+ {
+  "key": "home.hero-meta.li-2",
+  "zh": "面向科學的深度學習"
+ },
+ {
+  "key": "home.hero-meta.li-3",
+  "zh": "多體學數據建模"
+ },
+ {
+  "key": "home.hero-meta.li-4",
+  "zh": "計算醫學影像"
+ },
+ {
+  "key": "home.eyebrow.p",
+  "zh": "01 — 實驗室簡介"
+ },
+ {
+  "key": "home.section-title.h2",
+  "zh": "一個把計算方法帶進生命科學的實驗室"
+ },
+ {
+  "key": "home.about-copy.p",
+  "zh": "AppAIBio Lab 隸屬於澳門中西創新學院（Macau Millennium College）數字科技學院， 以「應用人工智能」與「生物信息學」為兩條主軸，處理從基因序列到臨床與農業表型的真實問題。"
+ },
+ {
+  "key": "home.about-copy.p-2",
+  "zh": "我們相信跨學科不是口號：生物學家提出機制，資料科學家建立模型， 臨床與農業夥伴驗證結果。實驗室以粵港澳大灣區為基地， 透過交流會與聯合研究，把方法論帶到真實場域。"
+ },
+ {
+  "key": "home.chip.li",
+  "zh": "澳門中西創新學院"
+ },
+ {
+  "key": "home.chip.li-2",
+  "zh": "數字科技學院"
+ },
+ {
+  "key": "home.chip.li-3",
+  "zh": "多 GPU 工作站"
+ },
+ {
+  "key": "home.chip.li-4",
+  "zh": "PyTorch · CUDA · LAMMPS"
+ },
+ {
+  "key": "home.pillars-num.span",
+  "zh": "01"
+ },
+ {
+  "key": "home.pillars-title.h3",
+  "zh": "高效能科學計算"
+ },
+ {
+  "key": "home.pillars-desc.p",
+  "zh": "以多 GPU 工作站與雲端算力資源，執行分子動力學、構象採樣與大規模序列分析。"
+ },
+ {
+  "key": "home.pillars-num.span-2",
+  "zh": "02"
+ },
+ {
+  "key": "home.pillars-title.h3-2",
+  "zh": "面向科學的深度學習"
+ },
+ {
+  "key": "home.pillars-desc.p-2",
+  "zh": "從蛋白質結構預測到基因變異判讀，把模型輸出的數值轉譯成可解釋的生物學結論。"
+ },
+ {
+  "key": "home.pillars-num.span-3",
+  "zh": "03"
+ },
+ {
+  "key": "home.pillars-title.h3-3",
+  "zh": "多體學數據建模"
+ },
+ {
+  "key": "home.pillars-desc.p-3",
+  "zh": "整合基因組、蛋白質體與代謝體資料，建立跨層次的關聯模型與生物標記候選清單。"
+ },
+ {
+  "key": "home.eyebrow.p-2",
+  "zh": "02 — 研究方向"
+ },
+ {
+  "key": "home.section-title.h2-2",
+  "zh": "研究方向與旗艦項目"
+ },
+ {
+  "key": "home.section-lede.p",
+  "zh": "四個彼此扣連的研究方向：從序列到結構、從模型到場域， 每一條都對應一個可交付的科學問題。"
+ },
+ {
+  "key": "home.card-index.span",
+  "zh": "01"
+ },
+ {
+  "key": "home.card-title.a",
+  "zh": "基因組學人工智能"
+ },
+ {
+  "key": "home.card-desc.p",
+  "zh": "以深度學習判讀基因變異、預測疾病風險，支援精準醫療的臨床決策流程。"
+ },
+ {
+  "key": "home.tag.li",
+  "zh": "深度學習"
+ },
+ {
+  "key": "home.tag.li-2",
+  "zh": "變異偵測"
+ },
+ {
+  "key": "home.tag.li-3",
+  "zh": "精準醫療"
+ },
+ {
+  "key": "home.card-expand-text.span",
+  "zh": "查看詳情"
+ },
+ {
+  "key": "home.card-panel-inner.li",
+  "zh": "基因組變異偵測與致病性排序"
+ },
+ {
+  "key": "home.card-panel-inner.li-2",
+  "zh": "多基因風險分數與族群差異校正"
+ },
+ {
+  "key": "home.card-panel-inner.li-3",
+  "zh": "模型可解釋性分析，輸出可供臨床討論的依據"
+ },
+ {
+  "key": "home.card-index.span-2",
+  "zh": "02"
+ },
+ {
+  "key": "home.card-title.a-2",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "home.card-desc.p-2",
+  "zh": "整合基因組、轉錄體、蛋白質體與代謝體，找出跨層次一致的生物標記。"
+ },
+ {
+  "key": "home.tag.li-4",
+  "zh": "基因組學"
+ },
+ {
+  "key": "home.tag.li-5",
+  "zh": "蛋白質體學"
+ },
+ {
+  "key": "home.tag.li-6",
+  "zh": "代謝體學"
+ },
+ {
+  "key": "home.card-expand-text.span-2",
+  "zh": "查看詳情"
+ },
+ {
+  "key": "home.card-panel-inner.li-4",
+  "zh": "批次效應校正與缺失值插補"
+ },
+ {
+  "key": "home.card-panel-inner.li-5",
+  "zh": "跨體學特徵選擇與路徑富集分析"
+ },
+ {
+  "key": "home.card-panel-inner.li-6",
+  "zh": "以外部隊列驗證標記的穩定性"
+ },
+ {
+  "key": "home.card-index.span-3",
+  "zh": "03"
+ },
+ {
+  "key": "home.card-title.a-3",
+  "zh": "分子模擬"
+ },
+ {
+  "key": "home.card-desc.p-3",
+  "zh": "以分子動力學與構象採樣，解釋突變、配體結合與材料界面的行為。"
+ },
+ {
+  "key": "home.tag.li-7",
+  "zh": "LAMMPS"
+ },
+ {
+  "key": "home.tag.li-8",
+  "zh": "分子動力學模擬"
+ },
+ {
+  "key": "home.tag.li-9",
+  "zh": "GPU 運算"
+ },
+ {
+  "key": "home.card-expand-text.span-3",
+  "zh": "查看詳情"
+ },
+ {
+  "key": "home.card-panel-inner.li-7",
+  "zh": "蛋白質構象變化與自由能計算"
+ },
+ {
+  "key": "home.card-panel-inner.li-8",
+  "zh": "配體—受體結合模式篩選"
+ },
+ {
+  "key": "home.card-panel-inner.li-9",
+  "zh": "以 GPU 加速縮短大規模篩選時間"
+ },
+ {
+  "key": "home.card-index.span-4",
+  "zh": "04"
+ },
+ {
+  "key": "home.card-title.a-4",
+  "zh": "農業健康基因組"
+ },
+ {
+  "key": "home.card-desc.p-4",
+  "zh": "以植物基因組與性狀資料，支援作物改良、病害早期診斷與精準營養。"
+ },
+ {
+  "key": "home.tag.li-10",
+  "zh": "植物基因組學"
+ },
+ {
+  "key": "home.tag.li-11",
+  "zh": "作物性狀"
+ },
+ {
+  "key": "home.tag.li-12",
+  "zh": "糧食安全"
+ },
+ {
+  "key": "home.card-expand-text.span-4",
+  "zh": "查看詳情"
+ },
+ {
+  "key": "home.card-panel-inner.li-10",
+  "zh": "作物泛基因組與基因功能預測"
+ },
+ {
+  "key": "home.card-panel-inner.li-11",
+  "zh": "品質與營養性狀的分子標記輔助選育"
+ },
+ {
+  "key": "home.card-panel-inner.li-12",
+  "zh": "田間影像與基因型資料的聯合分析"
+ },
+ {
+  "key": "home.stat-value.span",
+  "zh": "4"
+ },
+ {
+  "key": "home.stat-label.p",
+  "zh": "核心研究方向"
+ },
+ {
+  "key": "home.stat-value.span-2",
+  "zh": "8"
+ },
+ {
+  "key": "home.stat-label.p-2",
+  "zh": "AI 沙龍已舉辦期數"
+ },
+ {
+  "key": "home.stat-value.span-3",
+  "zh": "1"
+ },
+ {
+  "key": "home.stat-label.p-3",
+  "zh": "首屆跨境智慧健康交流會"
+ },
+ {
+  "key": "home.stat-value.span-4",
+  "zh": "3"
+ },
+ {
+  "key": "home.stat-label.p-4",
+  "zh": "核心計算能力"
+ },
+ {
+  "key": "home.eyebrow.p-3",
+  "zh": "03 — 最新動態"
+ },
+ {
+  "key": "home.section-title.h2-3",
+  "zh": "最新動態"
+ },
+ {
+  "key": "home.section-lede.p-2",
+  "zh": "學術交流、研究成果與招募訊息。"
+ },
+ {
+  "key": "home.news-item-date.span",
+  "zh": "2026.08.14"
+ },
+ {
+  "key": "home.news-item-tag.span",
+  "zh": "活動"
+ },
+ {
+  "key": "home.news-item-title.span",
+  "zh": "首屆跨境智慧健康交流會於中西創新學院舉行"
+ },
+ {
+  "key": "home.news-item-date.span-2",
+  "zh": "2025.06.19"
+ },
+ {
+  "key": "home.news-item-tag.span-2",
+  "zh": "講座"
+ },
+ {
+  "key": "home.news-item-title.span-2",
+  "zh": "第八期 AI 沙龍：AI 結合基因組學，從定序走向精準醫療"
+ },
+ {
+  "key": "home.news-item-date.span-3",
+  "zh": "持續招募"
+ },
+ {
+  "key": "home.news-item-tag.span-3",
+  "zh": "招募"
+ },
+ {
+  "key": "home.news-item-title.span-3",
+  "zh": "研究助理與實習生持續招募中（計算生物、資料科學背景優先）"
+ },
+ {
+  "key": "home.eyebrow.p-4",
+  "zh": "04 — 合作"
+ },
+ {
+  "key": "home.cta-title.h2",
+  "zh": "一起展開下一個合作"
+ },
+ {
+  "key": "home.cta-text.p",
+  "zh": "無論你是想攻讀研究學位、尋求跨學科合作，或代表產業端探索智慧健康應用， 我們都樂意從一次對話開始。"
+ },
+ {
+  "key": "home.btn.a-5",
+  "zh": "看我們的研究"
+ },
+ {
+  "key": "home.footer-col.a-6",
+  "zh": "AI 基因組學"
+ },
+ {
+  "key": "home.footer-col.a-7",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "home.footer-col.a-8",
+  "zh": "分子模擬"
+ },
+ {
+  "key": "home.footer-col.a-9",
+  "zh": "農業健康"
+ },
+ {
+  "key": "home.footer-bottom.p",
+  "zh": "© <span id=\"year\">2026</span> AppAIBio Lab. 版權所有。"
+ },
+ {
+  "key": "home.footer-bottom.p-2",
+  "zh": "應用人工智能與生物信息實驗室　·　澳門中西創新學院"
+ },
+ {
+  "key": "home.nav.nav-aria-label",
+  "zh": "主導覽"
+ },
+ {
+  "key": "home.nav-toggle.button-aria-label",
+  "zh": "開啟選單"
+ },
+ {
+  "key": "home.hero-meta.ul-aria-label",
+  "zh": "研究範疇"
+ },
+ {
+  "key": "home.card-media.img-alt",
+  "zh": "抽象插畫：DNA 雙螺旋與神經網絡節點連結，象徵人工智能應用於基因組學"
+ },
+ {
+  "key": "home.card-media.img-alt-2",
+  "zh": "抽象插畫：多層同心環代表基因組、蛋白質體與代謝體資料層次"
+ },
+ {
+  "key": "home.card-media.img-alt-3",
+  "zh": "抽象插畫：分子動力學模擬中的粒子軌跡與分子結構"
+ },
+ {
+  "key": "home.card-media.img-alt-4",
+  "zh": "抽象插畫：葉脈中的 DNA 雙螺旋與稻穗，象徵農業基因組與健康應用"
+ },
+ {
+  "key": "home.section.section-aria-label",
+  "zh": "實驗室概況數字"
+ },
+ {
+  "key": "home.to-top.button-aria-label",
+  "zh": "回到頁首"
+ },
+ {
+  "key": "research.pagetitle.h1",
+  "zh": "研究方向"
+ },
+ {
+  "key": "research.page-header-inner.p",
+  "zh": "四個方向、一套方法論：把資料整理成模型，把模型轉譯成可驗證的生物學結論。 以下說明每一條研究線的問題意識、方法與應用場域。"
+ },
+ {
+  "key": "research.research-aside.h2",
+  "zh": "本章目錄"
+ },
+ {
+  "key": "research.aside-nav.a",
+  "zh": "01 · 基因組學人工智能"
+ },
+ {
+  "key": "research.aside-nav.a-2",
+  "zh": "02 · 多體學整合"
+ },
+ {
+  "key": "research.aside-nav.a-3",
+  "zh": "03 · 分子模擬"
+ },
+ {
+  "key": "research.aside-nav.a-4",
+  "zh": "04 · 農業健康"
+ },
+ {
+  "key": "research.aside-nav.a-5",
+  "zh": "05 · 計算平台"
+ },
+ {
+  "key": "research.research-block-num.span",
+  "zh": "01"
+ },
+ {
+  "key": "research.research-block-head.h2",
+  "zh": "AI for Genomics <span class=\"research-block__zh\">基因組學的人工智慧與精準醫療</span>"
+ },
+ {
+  "key": "research.research-block.p",
+  "zh": "定序成本下降之後，真正的瓶頸不再是產生資料，而是判斷哪些變異具有意義。 本方向以深度學習處理序列層訊號，從變異偵測、致病性排序到風險預測， 建立可重複、可比較的分析流程。"
+ },
+ {
+  "key": "research.figure.figcaption",
+  "zh": "圖一：序列資料與模型之間的對應關係——每一個節點都是一個可檢驗的特徵。"
+ },
+ {
+  "key": "research.research-block.p-2",
+  "zh": "我們特別關注模型的「可解釋性」：臨床決策需要理由，而不只是一個分數。 因此每一條預測流程都會保留特徵貢獻、路徑註釋與不確定性估計， 讓結果能進入跨專業討論。"
+ },
+ {
+  "key": "research.split-list.h3",
+  "zh": "方法"
+ },
+ {
+  "key": "research.split-list.li",
+  "zh": "卷積與 Transformer 序列模型"
+ },
+ {
+  "key": "research.split-list.li-2",
+  "zh": "變異致病性排序與校準"
+ },
+ {
+  "key": "research.split-list.li-3",
+  "zh": "多基因風險分數與族群校正"
+ },
+ {
+  "key": "research.split-list.h3-2",
+  "zh": "應用"
+ },
+ {
+  "key": "research.split-list.li-4",
+  "zh": "遺傳疾病輔助診斷"
+ },
+ {
+  "key": "research.split-list.li-5",
+  "zh": "腫瘤基因組與用藥選擇"
+ },
+ {
+  "key": "research.split-list.li-6",
+  "zh": "健康風險分層與篩查"
+ },
+ {
+  "key": "research.research-block-num.span-2",
+  "zh": "02"
+ },
+ {
+  "key": "research.research-block-head.h2-2",
+  "zh": "Multi-omics Integration <span class=\"research-block__zh\">多體學數據整合與生物標記發現</span>"
+ },
+ {
+  "key": "research.research-block.p-3",
+  "zh": "基因組告訴我們「可能發生什麼」，轉錄體與蛋白質體告訴我們「正在發生什麼」， 代謝體則反映「已經發生什麼」。單一層次的資料往往只說一半的故事， 本方向以統計與機器學習方法把多層訊號對齊。"
+ },
+ {
+  "key": "research.figure.figcaption-2",
+  "zh": "圖二：基因組、蛋白質體與代謝體的同層與跨層關聯，是標記發現的基礎。"
+ },
+ {
+  "key": "research.research-block.p-4",
+  "zh": "在方法上，我們先處理批次效應與缺失值，再做跨體學特徵選擇， 最後以獨立隊列驗證標記的穩定性。這樣得到的候選清單， 才有機會進入後續的實驗驗證。"
+ },
+ {
+  "key": "research.split-list.h3-3",
+  "zh": "方法"
+ },
+ {
+  "key": "research.split-list.li-7",
+  "zh": "批次校正與缺失值插補"
+ },
+ {
+  "key": "research.split-list.li-8",
+  "zh": "多區塊降維與整合聚類"
+ },
+ {
+  "key": "research.split-list.li-9",
+  "zh": "路徑富集與網絡分析"
+ },
+ {
+  "key": "research.split-list.h3-4",
+  "zh": "應用"
+ },
+ {
+  "key": "research.split-list.li-10",
+  "zh": "疾病亞型分層"
+ },
+ {
+  "key": "research.split-list.li-11",
+  "zh": "療效與預後標記"
+ },
+ {
+  "key": "research.split-list.li-12",
+  "zh": "精準營養與代謝評估"
+ },
+ {
+  "key": "research.research-block-num.span-3",
+  "zh": "03"
+ },
+ {
+  "key": "research.research-block-head.h2-3",
+  "zh": "Molecular Simulation <span class=\"research-block__zh\">分子模擬、構象採樣與高效能計算</span>"
+ },
+ {
+  "key": "research.research-block.p-5",
+  "zh": "有些問題無法只靠靜態結構回答：突變如何改變構象？配體以什麼姿態結合？ 材料界面在溫度變化下如何重排？分子動力學提供了一個可控的「計算實驗」場域。"
+ },
+ {
+  "key": "research.figure.figcaption-3",
+  "zh": "圖三：粒子軌跡與能量景觀——模擬把時間維度帶進結構分析。"
+ },
+ {
+  "key": "research.research-block.p-6",
+  "zh": "實驗室以 LAMMPS 與 GPU 加速流程執行大規模模擬， 並把模擬結果與實驗量測比對。重點不在於跑得多快， 而在於每一次計算都能回答一個具體的科學假設。"
+ },
+ {
+  "key": "research.split-list.h3-5",
+  "zh": "方法"
+ },
+ {
+  "key": "research.split-list.li-13",
+  "zh": "全原子與粗粒化分子動力學"
+ },
+ {
+  "key": "research.split-list.li-14",
+  "zh": "自由能計算與傘狀採樣"
+ },
+ {
+  "key": "research.split-list.li-15",
+  "zh": "GPU 平行化與工作流程自動化"
+ },
+ {
+  "key": "research.split-list.h3-6",
+  "zh": "應用"
+ },
+ {
+  "key": "research.split-list.li-16",
+  "zh": "蛋白質構象與穩定性"
+ },
+ {
+  "key": "research.split-list.li-17",
+  "zh": "配體—受體結合模式"
+ },
+ {
+  "key": "research.split-list.li-18",
+  "zh": "材料與界面行為模擬"
+ },
+ {
+  "key": "research.research-block-num.span-4",
+  "zh": "04"
+ },
+ {
+  "key": "research.research-block-head.h2-4",
+  "zh": "Agri-Health Genomics <span class=\"research-block__zh\">農業健康、植物基因組與精準營養</span>"
+ },
+ {
+  "key": "research.research-block.p-7",
+  "zh": "「健康」不只發生在醫院裡。作物中的營養成分、病害抗性與環境適應， 最終都會回到人的餐桌。本方向以植物基因組為起點， 連接性狀解析、分子育種與智慧農業。"
+ },
+ {
+  "key": "research.figure.figcaption-4",
+  "zh": "圖四：從葉片到餐桌——基因型、性狀與營養價值之間的連結。"
+ },
+ {
+  "key": "research.research-block.p-8",
+  "zh": "我們與農業研究單位交流泛基因組與性狀資料的應用， 並嘗試把田間影像、環境數據與基因型整合進同一套分析框架。 這條路線的目標很務實：讓育種決策更快、更準。"
+ },
+ {
+  "key": "research.split-list.h3-7",
+  "zh": "方法"
+ },
+ {
+  "key": "research.split-list.li-19",
+  "zh": "泛基因組與結構變異分析"
+ },
+ {
+  "key": "research.split-list.li-20",
+  "zh": "全基因組關聯分析（GWAS）"
+ },
+ {
+  "key": "research.split-list.li-21",
+  "zh": "表型影像與環境資料整合"
+ },
+ {
+  "key": "research.split-list.h3-8",
+  "zh": "應用"
+ },
+ {
+  "key": "research.split-list.li-22",
+  "zh": "品質與營養性狀改良"
+ },
+ {
+  "key": "research.split-list.li-23",
+  "zh": "病害早期診斷"
+ },
+ {
+  "key": "research.split-list.li-24",
+  "zh": "糧食安全與氣候適應"
+ },
+ {
+  "key": "research.research-block-num.span-5",
+  "zh": "05"
+ },
+ {
+  "key": "research.research-block-head.h2-5",
+  "zh": "Computing Platform <span class=\"research-block__zh\">計算平台與工具鏈</span>"
+ },
+ {
+  "key": "research.research-block.p-9",
+  "zh": "研究方法能否落地，取決於背後的計算基礎。實驗室以多 GPU 工作站 配合雲端算力資源，建立從資料前處理、模型訓練到模擬執行的完整工具鏈。"
+ },
+ {
+  "key": "research.chip.li",
+  "zh": "PyTorch"
+ },
+ {
+  "key": "research.chip.li-2",
+  "zh": "CUDA"
+ },
+ {
+  "key": "research.chip.li-3",
+  "zh": "LAMMPS"
+ },
+ {
+  "key": "research.chip.li-4",
+  "zh": "Jupyter"
+ },
+ {
+  "key": "research.chip.li-5",
+  "zh": "多 GPU 工作站"
+ },
+ {
+  "key": "research.chip.li-6",
+  "zh": "雲端運算"
+ },
+ {
+  "key": "research.research-block.p-10",
+  "zh": "所有流程以版本控制與環境描述檔管理，確保同一份資料在任何一台機器上 都能得到相同結果——這是可重複研究的基本要求。"
+ },
+ {
+  "key": "research.eyebrow.p",
+  "zh": "下一步"
+ },
+ {
+  "key": "research.cta-title.h2",
+  "zh": "有值得建模的問題嗎？"
+ },
+ {
+  "key": "research.cta-text.p",
+  "zh": "帶著你的資料、假設或一個還沒想清楚的問題來談談。跨領域合作通常從一杯咖啡開始。"
+ },
+ {
+  "key": "research.btn.a-2",
+  "zh": "聯絡實驗室"
+ },
+ {
+  "key": "research.btn.a-3",
+  "zh": "認識團隊"
+ },
+ {
+  "key": "research.footer-col.a-6",
+  "zh": "AI 基因組學"
+ },
+ {
+  "key": "research.footer-col.a-7",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "research.footer-col.a-8",
+  "zh": "分子模擬"
+ },
+ {
+  "key": "research.footer-col.a-9",
+  "zh": "農業健康"
+ },
+ {
+  "key": "research.footer-bottom.p",
+  "zh": "© <span id=\"year\">2026</span> AppAIBio Lab. 版權所有。"
+ },
+ {
+  "key": "research.footer-bottom.p-2",
+  "zh": "應用人工智能與生物信息實驗室　·　澳門中西創新學院"
+ },
+ {
+  "key": "research.nav.nav-aria-label",
+  "zh": "主導覽"
+ },
+ {
+  "key": "research.nav-toggle.button-aria-label",
+  "zh": "開啟選單"
+ },
+ {
+  "key": "research.research-aside.aside-aria-label",
+  "zh": "本章目錄"
+ },
+ {
+  "key": "research.figure.img-alt",
+  "zh": "DNA 序列與神經網絡節點連結的抽象示意圖"
+ },
+ {
+  "key": "research.figure.img-alt-2",
+  "zh": "多層同心環與熱圖色塊組成的多體學資料層次示意圖"
+ },
+ {
+  "key": "research.figure.img-alt-3",
+  "zh": "分子動力學模擬的粒子軌跡與球體分子結構示意圖"
+ },
+ {
+  "key": "research.figure.img-alt-4",
+  "zh": "葉脈中的 DNA 雙螺旋與稻穗的抽象示意圖"
+ },
+ {
+  "key": "research.to-top.button-aria-label",
+  "zh": "回到頁首"
+ },
+ {
+  "key": "people.pagetitle.h1",
+  "zh": "團隊"
+ },
+ {
+  "key": "people.page-header-inner.p",
+  "zh": "一個小而跨域的團隊：計算、生物與臨床視角在同一個房間裡對話。 我們相信好的研究問題，往往來自不同背景的人願意把話講清楚。"
+ },
+ {
+  "key": "people.eyebrow.p",
+  "zh": "01 — 實驗室主持人"
+ },
+ {
+  "key": "people.section-title.h2",
+  "zh": "實驗室主持人"
+ },
+ {
+  "key": "people.section-lede.p",
+  "zh": "負責研究方向規劃、跨機構合作與學生指導。"
+ },
+ {
+  "key": "people.pi-card-avatar.div",
+  "zh": "KC"
+ },
+ {
+  "key": "people.pi-card.h2",
+  "zh": "陳俊杰"
+ },
+ {
+  "key": "people.pi-card-role.span",
+  "zh": "陳俊杰 · 助理教授"
+ },
+ {
+  "key": "people.pi-card.p",
+  "zh": "澳門中西創新學院數字科技學院助理教授，AppAIBio Lab 主持人。 研究聚焦人工智能與基因組學的交叉應用，從 DNA 定序技術的演進出發， 探討機器學習如何改變基因科學的研究與應用模式， 並延伸至精準醫療、多體學整合與農業健康等場域。"
+ },
+ {
+  "key": "people.pi-card.p-2",
+  "zh": "在校內外透過 AI 沙龍與跨境交流會推動跨學科對話， 主張「先問對問題，再選模型」——方法服務於問題，而不是相反。"
+ },
+ {
+  "key": "people.tag.li",
+  "zh": "人工智能與機器學習"
+ },
+ {
+  "key": "people.tag.li-2",
+  "zh": "基因組學"
+ },
+ {
+  "key": "people.tag.li-3",
+  "zh": "多體學"
+ },
+ {
+  "key": "people.tag.li-4",
+  "zh": "精準醫療"
+ },
+ {
+  "key": "people.tag.li-5",
+  "zh": "農業基因組學"
+ },
+ {
+  "key": "people.eyebrow.p-2",
+  "zh": "02 — 招募位置"
+ },
+ {
+  "key": "people.section-title.h2-2",
+  "zh": "團隊現況與招募"
+ },
+ {
+  "key": "people.section-lede.p-2",
+  "zh": "實驗室正逐步擴編。以下位置持續開放，歡迎主動聯絡； 我們更在意你解決問題的方式，而不是你已經會多少工具。"
+ },
+ {
+  "key": "people.opening-status.span",
+  "zh": "招聘中 · 全職"
+ },
+ {
+  "key": "people.opening.h3",
+  "zh": "研究助理 Research Assistant"
+ },
+ {
+  "key": "people.opening.p",
+  "zh": "協助資料清理、模型訓練與實驗記錄。具 Python、Linux 基礎， 對生物資料有好奇心即可；有定序資料處理經驗者優先。"
+ },
+ {
+  "key": "people.opening-status.span-2",
+  "zh": "開放 · 實習"
+ },
+ {
+  "key": "people.opening.h3-2",
+  "zh": "資料科學實習生"
+ },
+ {
+  "key": "people.opening.p-2",
+  "zh": "參與視覺化、特徵工程與文獻整理，每週投入 8–12 小時。 適合資訊、統計、生醫相關科系在讀學生。"
+ },
+ {
+  "key": "people.opening-status.span-3",
+  "zh": "開放 · 合作"
+ },
+ {
+  "key": "people.opening.h3-3",
+  "zh": "訪問學者與合作夥伴"
+ },
+ {
+  "key": "people.opening.p-3",
+  "zh": "歡迎臨床、農業與產業端提出共同研究題目。 我們可以提供計算方法與分析流程，你提供場域與資料。"
+ },
+ {
+  "key": "people.eyebrow.p-3",
+  "zh": "03 — 我們怎麼工作"
+ },
+ {
+  "key": "people.section-title.h2-3",
+  "zh": "我們怎麼工作"
+ },
+ {
+  "key": "people.about-copy.p",
+  "zh": "研究是一連串可以被檢查的決定。實驗室把「可重複」放在「漂亮」之前， 把「說清楚」放在「做很多」之前。"
+ },
+ {
+  "key": "people.about-copy.p-2",
+  "zh": "每週一次小組討論，每次由一位成員報告正在處理的卡點； 沒有進度也要說，因為卡住的地方通常最有價值。"
+ },
+ {
+  "key": "people.pillars-num.span",
+  "zh": "01"
+ },
+ {
+  "key": "people.pillars-title.h3",
+  "zh": "可重複優先"
+ },
+ {
+  "key": "people.pillars-desc.p",
+  "zh": "程式碼、環境與參數都要能被下一個人重跑一次，結果才有意義。"
+ },
+ {
+  "key": "people.pillars-num.span-2",
+  "zh": "02"
+ },
+ {
+  "key": "people.pillars-title.h3-2",
+  "zh": "跨域對話"
+ },
+ {
+  "key": "people.pillars-desc.p-2",
+  "zh": "生物學家與工程師一起讀數據，避免模型解了一個沒人問的問題。"
+ },
+ {
+  "key": "people.pillars-num.span-3",
+  "zh": "03"
+ },
+ {
+  "key": "people.pillars-title.h3-3",
+  "zh": "誠實呈現"
+ },
+ {
+  "key": "people.pillars-desc.p-3",
+  "zh": "不確定性、失敗的實驗與負面結果都會留下記錄，這是科學的一部分。"
+ },
+ {
+  "key": "people.eyebrow.p-4",
+  "zh": "加入我們"
+ },
+ {
+  "key": "people.cta-title.h2",
+  "zh": "好奇心是唯一的門檻"
+ },
+ {
+  "key": "people.cta-text.p",
+  "zh": "如果你正在找一個可以把程式、生物與臨床問題放在一起想的地方，寫封信給我們。"
+ },
+ {
+  "key": "people.btn.a-2",
+  "zh": "與我們聯絡"
+ },
+ {
+  "key": "people.btn.a-3",
+  "zh": "看我們的研究"
+ },
+ {
+  "key": "people.footer-col.a-6",
+  "zh": "AI 基因組學"
+ },
+ {
+  "key": "people.footer-col.a-7",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "people.footer-col.a-8",
+  "zh": "分子模擬"
+ },
+ {
+  "key": "people.footer-col.a-9",
+  "zh": "農業健康"
+ },
+ {
+  "key": "people.footer-bottom.p",
+  "zh": "© <span id=\"year\">2026</span> AppAIBio Lab. 版權所有。"
+ },
+ {
+  "key": "people.footer-bottom.p-2",
+  "zh": "應用人工智能與生物信息實驗室　·　澳門中西創新學院"
+ },
+ {
+  "key": "people.nav.nav-aria-label",
+  "zh": "主導覽"
+ },
+ {
+  "key": "people.nav-toggle.button-aria-label",
+  "zh": "開啟選單"
+ },
+ {
+  "key": "people.pi-card-interests.ul-aria-label",
+  "zh": "研究興趣"
+ },
+ {
+  "key": "people.to-top.button-aria-label",
+  "zh": "回到頁首"
+ },
+ {
+  "key": "news.page-aside.aside-aria-label",
+  "zh": "本頁目錄"
+ },
+ {
+  "key": "news.page-aside.h2",
+  "zh": "本頁目錄"
+ },
+ {
+  "key": "news.page-aside.a",
+  "zh": "2026 · 跨境健康交流會"
+ },
+ {
+  "key": "news.page-aside.a-2",
+  "zh": "2025 · 第八期 AI 沙龍"
+ },
+ {
+  "key": "news.page-aside.a-3",
+  "zh": "開放招募與徵稿"
+ },
+ {
+  "key": "news.pagetitle.h1",
+  "zh": "動態與活動"
+ },
+ {
+  "key": "news.page-header-inner.p",
+  "zh": "交流會、講座與招募訊息。我們把活動視為研究的一部分： 讓不同領域的人在同一個問題上停留久一點。"
+ },
+ {
+  "key": "news.research-block-num.span",
+  "zh": "2026.08.14"
+ },
+ {
+  "key": "news.research-block-head.h2",
+  "zh": "Inaugural Cross-border Smart Health Forum <span class=\"research-block__zh\">首屆跨境智慧健康交流會於中西創新學院舉行</span>"
+ },
+ {
+  "key": "news.research-block.p",
+  "zh": "首屆跨境智慧健康交流會於中西創新學院舉行，採「線上＋線下」同步直播， 匯聚粵港澳大灣區及跨學科領域的專家學者，圍繞人工智能、生物資訊學、 臨床醫療與智慧健康食物研發等議題展開研討。"
+ },
+ {
+  "key": "news.figure.figcaption",
+  "zh": "圖：跨境協作的意義，在於讓方法與場域真正接上——從資料到臨床，從實驗室到餐桌。"
+ },
+ {
+  "key": "news.research-block.p-2",
+  "zh": "學院院長仲偉合致辭時表示，人工智能與大數據正深度重塑醫療與健康管理模式， 智慧健康已延伸至精準營養、跨境協作與人才培養等層面。 是次交流會邀請五位嘉賓分享，議題涵蓋從分子生命科學、源頭營養、 公衛感控到臨床數據與 AI 醫療大模型："
+ },
+ {
+  "key": "news.split-list.h3",
+  "zh": "植物與糧食"
+ },
+ {
+  "key": "news.split-list.li",
+  "zh": "胡海飛（廣東省農業科學院水稻研究所）— 植物泛基因組技術的開發及應用"
+ },
+ {
+  "key": "news.split-list.li-2",
+  "zh": "趙均良（廣東省農業科學院水稻研究所）— 水稻品質與營養分子設計育種"
+ },
+ {
+  "key": "news.split-list.h3-2",
+  "zh": "人工智能與臨床"
+ },
+ {
+  "key": "news.split-list.li-3",
+  "zh": "敬馮時（澳門城市大學）— Cleanhands AI：人工智能手衛生監測系統"
+ },
+ {
+  "key": "news.split-list.li-4",
+  "zh": "韓守裕（澳門科技大學）— Long COVID in Macau（LOCOMAC）隊列研究"
+ },
+ {
+  "key": "news.split-list.li-5",
+  "zh": "陳浩（香港科技大學）— Large AI Models for Transforming Healthcare"
+ },
+ {
+  "key": "news.research-block.p-3",
+  "zh": "對實驗室而言，這場交流會的價值不只是議程：它把植物基因組、臨床數據與 醫療大模型放在同一張桌子上，正好對應我們的四個研究方向。"
+ },
+ {
+  "key": "news.research-block-num.span-2",
+  "zh": "2025.06.19"
+ },
+ {
+  "key": "news.research-block-head.h2-2",
+  "zh": "AI Salon #8 — AI Meets Genomics <span class=\"research-block__zh\">第八期 AI 沙龍：AI 結合基因組學，從定序走向精準醫療</span>"
+ },
+ {
+  "key": "news.research-block.p-4",
+  "zh": "第八期「AI 沙龍」由數字科技學院助理教授陳俊杰主講， 從基因組學、蛋白質體學與代謝體學等「多組學」概念出發， 說明 DNA 定序技術的演進，以及人工智能與機器學習如何改變基因科學的研究模式。"
+ },
+ {
+  "key": "news.research-block.p-5",
+  "zh": "講座以具體案例說明技術落點：AlphaFold 實現蛋白質三維結構預測、 DeepVariant 用於偵測遺傳變異、AI 加速藥物設計； 在臨床上則涵蓋癌症基因預後、個人化療法選擇與遺傳性疾病診斷。 農業方面，AI 結合植物基因組學可用於基因功能預測、作物性狀改良與病害早期診斷。"
+ },
+ {
+  "key": "news.research-block.p-6",
+  "zh": "講座亦指出當前挑戰：資料異質性、模型可解釋性與高運算需求。 未來的關鍵在於跨領域合作——生物學家、數據科學家與臨床醫師必須共用同一套語言。"
+ },
+ {
+  "key": "news.research-block-num.span-3",
+  "zh": "持續招募"
+ },
+ {
+  "key": "news.research-block-head.h2-3",
+  "zh": "Open Call — Research Assistants &amp; Interns <span class=\"research-block__zh\">研究助理與實習生持續招募</span>"
+ },
+ {
+  "key": "news.research-block.p-7",
+  "zh": "實驗室持續招募研究助理與實習生，參與資料清理、模型訓練、 文獻整理與視覺化工作。我們不預設你已經會哪些工具， 但期待你願意把問題問清楚、把流程記錄下來。"
+ },
+ {
+  "key": "news.research-block.p-8",
+  "zh": "有興趣者請透過聯絡表單簡述背景與可投入時間， 並附上任何能展現你思考方式的作品（程式碼、報告或筆記皆可）。"
+ },
+ {
+  "key": "news.footer-col.a-6",
+  "zh": "AI 基因組學"
+ },
+ {
+  "key": "news.footer-col.a-7",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "news.footer-col.a-8",
+  "zh": "分子模擬"
+ },
+ {
+  "key": "news.footer-col.a-9",
+  "zh": "農業健康"
+ },
+ {
+  "key": "news.footer-bottom.p",
+  "zh": "© <span id=\"year\">2026</span> AppAIBio Lab. 版權所有。"
+ },
+ {
+  "key": "news.footer-bottom.p-2",
+  "zh": "應用人工智能與生物信息實驗室　·　澳門中西創新學院"
+ },
+ {
+  "key": "news.nav.nav-aria-label",
+  "zh": "主導覽"
+ },
+ {
+  "key": "news.nav-toggle.button-aria-label",
+  "zh": "開啟選單"
+ },
+ {
+  "key": "news.figure.img-alt",
+  "zh": "抽象插畫：橋樑連接分子結構與神經網絡，象徵跨境與跨學科協作"
+ },
+ {
+  "key": "news.to-top.button-aria-label",
+  "zh": "回到頁首"
+ },
+ {
+  "key": "join.pagetitle.h1",
+  "zh": "來談談吧"
+ },
+ {
+  "key": "join.page-header-inner.p",
+  "zh": "研究合作、研究生與實習申請、媒體採訪，或只是想看看實驗室長什麼樣子—— 填寫下方表單，我們會在 2–3 個工作天內回覆。"
+ },
+ {
+  "key": "join.eyebrow.p",
+  "zh": "01 — 聯絡資訊"
+ },
+ {
+  "key": "join.section-title.h2",
+  "zh": "實驗室聯絡方式"
+ },
+ {
+  "key": "join.info-label.span",
+  "zh": "所屬單位"
+ },
+ {
+  "key": "join.info-value.p",
+  "zh": "AppAIBio Lab（應用人工智能與生物信息實驗室）<br /> Faculty of Digital Technology<br /> Macau Millennium College（澳門中西創新學院）"
+ },
+ {
+  "key": "join.info-label.span-2",
+  "zh": "位置"
+ },
+ {
+  "key": "join.info-value.p-2",
+  "zh": "中國澳門"
+ },
+ {
+  "key": "join.info-label.span-3",
+  "zh": "查詢"
+ },
+ {
+  "key": "join.info-value.p-3",
+  "zh": "請使用右側表單，我們會依主旨分派給對應成員。"
+ },
+ {
+  "key": "join.info-label.span-4",
+  "zh": "回覆時間"
+ },
+ {
+  "key": "join.info-value.p-4",
+  "zh": "2–3 個工作天"
+ },
+ {
+  "key": "join.info-label.span-5",
+  "zh": "到訪"
+ },
+ {
+  "key": "join.info-value.p-5",
+  "zh": "如需到訪實驗室，請先透過表單預約，我們會提供校園位置與到訪安排。"
+ },
+ {
+  "key": "join.section-title.h2-2",
+  "zh": "發送訊息"
+ },
+ {
+  "key": "join.section-lede.p",
+  "zh": "標示 <span style=\"color: #c2410c\">*</span> 的欄位為必填。"
+ },
+ {
+  "key": "join.form-note.label",
+  "zh": "不要填寫這個欄位："
+ },
+ {
+  "key": "join.field.label",
+  "zh": "姓名 <span class=\"req\">*</span>"
+ },
+ {
+  "key": "join.field.label-2",
+  "zh": "電子郵件 <span class=\"req\">*</span>"
+ },
+ {
+  "key": "join.field.label-3",
+  "zh": "機構"
+ },
+ {
+  "key": "join.field.label-4",
+  "zh": "聯絡主旨 <span class=\"req\">*</span>"
+ },
+ {
+  "key": "join.topic.option",
+  "zh": "請選擇…"
+ },
+ {
+  "key": "join.topic.option-2",
+  "zh": "研究合作"
+ },
+ {
+  "key": "join.topic.option-3",
+  "zh": "研究生／研究助理"
+ },
+ {
+  "key": "join.topic.option-4",
+  "zh": "實習"
+ },
+ {
+  "key": "join.topic.option-5",
+  "zh": "媒體採訪"
+ },
+ {
+  "key": "join.topic.option-6",
+  "zh": "其他"
+ },
+ {
+  "key": "join.field.label-5",
+  "zh": "訊息內容 <span class=\"req\">*</span>"
+ },
+ {
+  "key": "join.btn.span",
+  "zh": "送出訊息"
+ },
+ {
+  "key": "join.form-note.p",
+  "zh": "送出後資料會儲存在 Netlify Forms 後台，僅用於回覆本次聯絡；表單在背景送出，不需要離開頁面。"
+ },
+ {
+  "key": "join.eyebrow.p-2",
+  "zh": "02 — 給學生的話"
+ },
+ {
+  "key": "join.section-title.h2-3",
+  "zh": "寫信之前，你可以先準備"
+ },
+ {
+  "key": "join.section-lede.p-2",
+  "zh": "我們不要求完美的履歷，但希望知道你想解決什麼問題。"
+ },
+ {
+  "key": "join.opening-status.span",
+  "zh": "第 01 步"
+ },
+ {
+  "key": "join.opening.h3",
+  "zh": "一句話說明動機"
+ },
+ {
+  "key": "join.opening.p",
+  "zh": "為什麼是這個實驗室、這個方向？具體比宏大更有說服力。"
+ },
+ {
+  "key": "join.opening-status.span-2",
+  "zh": "第 02 步"
+ },
+ {
+  "key": "join.opening.h3-2",
+  "zh": "附上一件作品"
+ },
+ {
+  "key": "join.opening.p-2",
+  "zh": "程式作業、數據分析報告、讀書筆記都可以；重點是你怎麼思考。"
+ },
+ {
+  "key": "join.opening-status.span-3",
+  "zh": "第 03 步"
+ },
+ {
+  "key": "join.opening.h3-3",
+  "zh": "說明可投入時間"
+ },
+ {
+  "key": "join.opening.p-3",
+  "zh": "學期間每週可投入的時數，會影響我們能安排的工作內容。"
+ },
+ {
+  "key": "join.footer-col.a-6",
+  "zh": "AI 基因組學"
+ },
+ {
+  "key": "join.footer-col.a-7",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "join.footer-col.a-8",
+  "zh": "分子模擬"
+ },
+ {
+  "key": "join.footer-col.a-9",
+  "zh": "農業健康"
+ },
+ {
+  "key": "join.footer-bottom.p",
+  "zh": "© <span id=\"year\">2026</span> AppAIBio Lab. 版權所有。"
+ },
+ {
+  "key": "join.footer-bottom.p-2",
+  "zh": "應用人工智能與生物信息實驗室　·　澳門中西創新學院"
+ },
+ {
+  "key": "join.nav.nav-aria-label",
+  "zh": "主導覽"
+ },
+ {
+  "key": "join.nav-toggle.button-aria-label",
+  "zh": "開啟選單"
+ },
+ {
+  "key": "join.name.input-placeholder",
+  "zh": "例如：陳大文"
+ },
+ {
+  "key": "join.email.input-placeholder",
+  "zh": "name@example.com"
+ },
+ {
+  "key": "join.organisation.input-placeholder",
+  "zh": "學校、公司或研究單位"
+ },
+ {
+  "key": "join.message.textarea-placeholder",
+  "zh": "簡述你的背景、想討論的問題，或希望合作的內容（至少 10 個字）。"
+ },
+ {
+  "key": "join.to-top.button-aria-label",
+  "zh": "回到頁首"
+ },
+ {
+  "key": "home.card-panel-inner.lead",
+  "zh": "我們把序列層的變異訊號與表現型資料對齊，建立可重複的分析流程："
+ },
+ {
+  "key": "home.card-panel-inner.lead-2",
+  "zh": "單一體學往往只說一半的故事。我們以多層次整合方法降低雜訊："
+ },
+ {
+  "key": "home.card-panel-inner.lead-3",
+  "zh": "模擬是介於理論與實驗之間的第三種證據。我們關注："
+ },
+ {
+  "key": "home.card-panel-inner.lead-4",
+  "zh": "農業健康是「同一健康」（One Health）的起點。實驗室參與的工作包括："
+ },
+ {
+  "key": "pub.page-aside.aside-aria-label",
+  "zh": "本頁目錄"
+ },
+ {
+  "key": "pub.page-aside.h2",
+  "zh": "本頁目錄"
+ },
+ {
+  "key": "pub.page-aside.a",
+  "zh": "2026 · 跨境健康交流會"
+ },
+ {
+  "key": "pub.page-aside.a-2",
+  "zh": "2025 · 第八期 AI 沙龍"
+ },
+ {
+  "key": "pub.page-aside.a-3",
+  "zh": "論文與預印本"
+ },
+ {
+  "key": "pub.pagetitle.h1",
+  "zh": "論文與演講"
+ },
+ {
+  "key": "pub.page-header-inner.p",
+  "zh": "把「已經公開發表或演講過的」與「仍在整理中的」分開列。本頁只收錄可公開查證的紀錄，不把投稿中的題目寫成已發表成果。"
+ },
+ {
+  "key": "pub.talk-num.span",
+  "zh": "2026.08.14"
+ },
+ {
+  "key": "pub.talk-head.h2",
+  "zh": "Inaugural Cross-border Smart Health Forum <span class=\"research-block__zh\">首屆跨境智慧健康交流會（澳門）</span>"
+ },
+ {
+  "key": "pub.talk.p",
+  "zh": "於澳門中西創新學院舉行，採線上與線下同步直播。學院院長仲偉合致開幕辭，指出人工智能與大數據正重塑醫療與健康管理模式；五位嘉賓分別就植物泛基因組、水稻分子育種、AI 手衛生監測、Long COVID 隊列研究與醫療大模型發表演講。"
+ },
+ {
+  "key": "pub.talk-cite.p",
+  "zh": "建議引用：Macau Millennium College. (2026, August 14). <em>Inaugural Cross-border Smart Health Forum</em> [Forum]. Macao SAR, China."
+ },
+ {
+  "key": "pub.talk-num.span-2",
+  "zh": "2025.06.19"
+ },
+ {
+  "key": "pub.talk-head.h2-2",
+  "zh": "AI Salon #8 — AI Meets Genomics <span class=\"research-block__zh\">第八期 AI 沙龍：從定序走向精準醫療</span>"
+ },
+ {
+  "key": "pub.talk.p-2",
+  "zh": "由數字科技學院助理教授陳俊杰主講。內容從基因組學、蛋白質體學與代謝體學等「多組學」概念出發，說明 DNA 定序技術的演進，以及機器學習如何改變基因科學的研究模式；並以 AlphaFold、DeepVariant 與 AI 輔助藥物設計為例，說明技術在臨床與農業的落點。"
+ },
+ {
+  "key": "pub.talk-cite.p-2",
+  "zh": "建議引用：Chan, K. (2025, June 19). <em>AI meets genomics: From sequencing to precision medicine</em> [Invited talk]. AI Salon #8, Macau Millennium College, Macao SAR, China."
+ },
+ {
+  "key": "pub.talk-num.span-3",
+  "zh": "狀態"
+ },
+ {
+  "key": "pub.talk-head.h2-3",
+  "zh": "Peer-reviewed articles <span class=\"research-block__zh\">期刊與會議論文（整理中）</span>"
+ },
+ {
+  "key": "pub.papers.p",
+  "zh": "實驗室的期刊論文清單仍在整理與 DOI 校對，完成後會在本頁逐條列出。在那之前，本頁不列出任何未經同儕審查的題目——把「正在寫」說成「已發表」，對讀者和作者都不是好事。"
+ },
+ {
+  "key": "pub.papers.p-2",
+  "zh": "需要某個方向的預印本、技術報告或資料處理流程，歡迎直接來信索取；我們會說明目前完成到哪一步、哪些結論還沒有把握。"
+ },
+ {
+  "key": "pub.link-1",
+  "zh": "議程與講者紀錄"
+ },
+ {
+  "key": "pub.link-2",
+  "zh": "講座內容整理"
+ },
+ {
+  "key": "pub.cta-1",
+  "zh": "索取預印本或技術報告"
+ },
+ {
+  "key": "about.nav.nav-aria-label",
+  "zh": "主導覽"
+ },
+ {
+  "key": "about.nav-toggle.button-aria-label",
+  "zh": "開啟選單"
+ },
+ {
+  "key": "about.pagetitle.h1",
+  "zh": "實驗室簡介"
+ },
+ {
+  "key": "about.page-header-inner.p",
+  "zh": "一個把計算方法帶進生命科學的實驗室：從基因序列到臨床與農業表型，我們用模型回答可以被檢驗的問題。"
+ },
+ {
+  "key": "about.eyebrow.p",
+  "zh": "01 — 我們是誰"
+ },
+ {
+  "key": "about.who-title.h2",
+  "zh": "兩條主軸，一個問題意識"
+ },
+ {
+  "key": "about.who.p",
+  "zh": "AppAIBio Lab 隸屬於澳門中西創新學院（Macau Millennium College）數字科技學院，以「應用人工智能」與「生物信息學」為兩條主軸。前者關心模型能不能解決問題，後者關心病學問題能不能被資料描述清楚——兩者交會的地方，就是我們日常工作的地方。"
+ },
+ {
+  "key": "about.who.p-2",
+  "zh": "實驗室以粵港澳大灣區為基地，透過交流會、聯合研究與課程教學，把方法論帶到真實場域。我們不追求把每一件事都做成產品，而是確保每一個模型都能回到一個具體的生物學或臨床問題。"
+ },
+ {
+  "key": "about.chip.li",
+  "zh": "澳門中西創新學院"
+ },
+ {
+  "key": "about.chip.li-2",
+  "zh": "數字科技學院"
+ },
+ {
+  "key": "about.chip.li-3",
+  "zh": "多 GPU 工作站"
+ },
+ {
+  "key": "about.chip.li-4",
+  "zh": "PyTorch · CUDA · LAMMPS"
+ },
+ {
+  "key": "about.eyebrow.p-2",
+  "zh": "02 — 計算基礎"
+ },
+ {
+  "key": "about.compute-title.h2",
+  "zh": "核心計算能力"
+ },
+ {
+  "key": "about.compute-lede.p",
+  "zh": "研究方法能否落地，取決於背後的計算基礎。三個環節缺一不可。"
+ },
+ {
+  "key": "about.pillars-num.span",
+  "zh": "01"
+ },
+ {
+  "key": "about.pillars-title.h3",
+  "zh": "算力"
+ },
+ {
+  "key": "about.pillars-desc.p",
+  "zh": "多 GPU 工作站配合雲端資源，支撐分子動力學、構象採樣與大規模序列分析。"
+ },
+ {
+  "key": "about.pillars-num.span-2",
+  "zh": "02"
+ },
+ {
+  "key": "about.pillars-title.h3-2",
+  "zh": "工具鏈"
+ },
+ {
+  "key": "about.pillars-desc.p-2",
+  "zh": "從資料前處理、模型訓練到模擬執行，以版本控制與環境描述檔管理每一步。"
+ },
+ {
+  "key": "about.pillars-num.span-3",
+  "zh": "03"
+ },
+ {
+  "key": "about.pillars-title.h3-3",
+  "zh": "可重複"
+ },
+ {
+  "key": "about.pillars-desc.p-3",
+  "zh": "同一份資料在任何一台機器上都能得到相同結果——這是我們對「結果」的最低要求。"
+ },
+ {
+  "key": "about.areas-num.span",
+  "zh": "03"
+ },
+ {
+  "key": "about.areas-title.h2",
+  "zh": "研究方向一覽"
+ },
+ {
+  "key": "about.areas.p",
+  "zh": "四條研究線彼此扣連：從序列到結構、從模型到場域。點進去可以看到每一條線的問題意識、方法與應用場域。"
+ },
+ {
+  "key": "about.areas-link.a",
+  "zh": "基因組學人工智能"
+ },
+ {
+  "key": "about.areas-link.a-2",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "about.areas-link.a-3",
+  "zh": "分子模擬與科學計算"
+ },
+ {
+  "key": "about.areas-link.a-4",
+  "zh": "農業健康基因組"
+ },
+ {
+  "key": "about.mile-num.span",
+  "zh": "04"
+ },
+ {
+  "key": "about.mile-title.h2",
+  "zh": "大事記"
+ },
+ {
+  "key": "about.mile.p",
+  "zh": "以下是可公開查證的節點。活動紀錄與議程細節放在「動態」頁。"
+ },
+ {
+  "key": "about.mile-h3.h3",
+  "zh": "2025.06.19"
+ },
+ {
+  "key": "about.mile.li",
+  "zh": "第八期 AI 沙龍：AI 結合基因組學，由陳俊杰助理教授主講"
+ },
+ {
+  "key": "about.mile-h3.h3-2",
+  "zh": "2026.08.14"
+ },
+ {
+  "key": "about.mile.li-2",
+  "zh": "首屆跨境智慧健康交流會於中西創新學院舉行，五位嘉賓分享"
+ },
+ {
+  "key": "about.mile-link.a",
+  "zh": "看完整動態"
+ },
+ {
+  "key": "about.eyebrow.p-3",
+  "zh": "下一步"
+ },
+ {
+  "key": "about.cta-title.h2",
+  "zh": "想先聊聊你的問題嗎？"
+ },
+ {
+  "key": "about.cta-text.p",
+  "zh": "不管是一個資料集、一個假設，還是一個還沒想清楚的疑問，都可以從一封信開始。"
+ },
+ {
+  "key": "about.cta-actions.a",
+  "zh": "聯絡實驗室"
+ },
+ {
+  "key": "about.cta-actions.a-2",
+  "zh": "看研究方向"
+ },
+ {
+  "key": "about.footer-col.a-6",
+  "zh": "AI 基因組學"
+ },
+ {
+  "key": "about.footer-col.a-7",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "about.footer-col.a-8",
+  "zh": "分子模擬"
+ },
+ {
+  "key": "about.footer-col.a-9",
+  "zh": "農業健康"
+ },
+ {
+  "key": "about.footer-bottom.p",
+  "zh": "© <span id=\"year\">2026</span> AppAIBio Lab. 版權所有。"
+ },
+ {
+  "key": "about.footer-bottom.p-2",
+  "zh": "應用人工智能與生物信息實驗室　·　澳門中西創新學院"
+ },
+ {
+  "key": "about.to-top.button-aria-label",
+  "zh": "回到頁首"
+ },
+ {
+  "key": "pub.matrix-caption",
+  "zh": "表一：研究方向與成果形式（不代表已發表）"
+ },
+ {
+  "key": "pub.matrix-th.1",
+  "zh": "研究方向"
+ },
+ {
+  "key": "pub.matrix-th.2",
+  "zh": "目前成果形式"
+ },
+ {
+  "key": "pub.matrix-th.3",
+  "zh": "可取得方式"
+ },
+ {
+  "key": "pub.matrix-r1-d",
+  "zh": "基因組學人工智能"
+ },
+ {
+  "key": "pub.matrix-r1-f",
+  "zh": "變異偵測與致病性排序的分析流程、模型可解釋性報告"
+ },
+ {
+  "key": "pub.matrix-r1-a",
+  "zh": "應要求提供程式碼與流程說明"
+ },
+ {
+  "key": "pub.matrix-r2-d",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "pub.matrix-r2-f",
+  "zh": "批次校正與特徵選擇腳本、跨層次視覺化圖表"
+ },
+ {
+  "key": "pub.matrix-r2-a",
+  "zh": "教學與合作交流中使用"
+ },
+ {
+  "key": "pub.matrix-r3-d",
+  "zh": "分子模擬"
+ },
+ {
+  "key": "pub.matrix-r3-f",
+  "zh": "LAMMPS 輸入檔、構象採樣與自由能計算設定"
+ },
+ {
+  "key": "pub.matrix-r3-a",
+  "zh": "實驗室內部使用，可提供參數說明"
+ },
+ {
+  "key": "pub.matrix-r4-d",
+  "zh": "農業健康基因組"
+ },
+ {
+  "key": "pub.matrix-r4-f",
+  "zh": "資料整理規範、性狀欄位字典與影像前處理流程"
+ },
+ {
+  "key": "pub.matrix-r4-a",
+  "zh": "與合作單位共用，需事先協議"
+ },
+ {
+  "key": "home.hero-actions.span",
+  "zh": "研究方向"
+ },
+ {
+  "key": "home.link-arrow.a",
+  "zh": "全部動態"
+ },
+ {
+  "key": "home.cta-actions.span",
+  "zh": "開始對話"
+ },
+ {
+  "key": "research.cta-actions.span",
+  "zh": "談談合作"
+ },
+ {
+  "key": "people.cta-actions.span",
+  "zh": "應徵或打個招呼"
+ },
+ {
+  "key": "news.related-head.h2",
+  "zh": "相關研究方向"
+ },
+ {
+  "key": "news.cta-actions.span",
+  "zh": "投遞申請"
+ },
+ {
+  "key": "about.areas-h3.h3",
+  "zh": "基因組學 × 多體學"
+ },
+ {
+  "key": "about.areas-h3.h3-2",
+  "zh": "分子模擬 × 農業健康"
+ },
+ {
+  "key": "home.hero-actions.span-2",
+  "zh": "加入我們"
+ },
+ {
+  "key": "home.hero-actions.span-3",
+  "zh": "學術交流會"
+ },
+ {
+  "key": "ui.skip",
+  "zh": "跳至主要內容"
+ },
+ {
+  "key": "ui.nav.home",
+  "zh": "首頁"
+ },
+ {
+  "key": "ui.nav.about",
+  "zh": "簡介"
+ },
+ {
+  "key": "ui.nav.research",
+  "zh": "研究方向"
+ },
+ {
+  "key": "ui.nav.people",
+  "zh": "團隊"
+ },
+ {
+  "key": "ui.nav.publications",
+  "zh": "論文成果"
+ },
+ {
+  "key": "ui.nav.news",
+  "zh": "動態"
+ },
+ {
+  "key": "ui.nav.activities",
+  "zh": "學術活動"
+ },
+ {
+  "key": "ui.nav.join",
+  "zh": "聯絡我們"
+ },
+ {
+  "key": "ui.cta.activities",
+  "zh": "學術活動"
+ },
+ {
+  "key": "ui.footer.sitemap",
+  "zh": "網站地圖"
+ },
+ {
+  "key": "ui.footer.research",
+  "zh": "研究方向"
+ },
+ {
+  "key": "ui.footer.contact",
+  "zh": "聯絡"
+ },
+ {
+  "key": "act.pagetitle.h1",
+  "zh": "學術活動"
+ },
+ {
+  "key": "act.page-header-inner.p",
+  "zh": "交流會、專題沙龍與工作坊。我們把活動當成研究的一部分——讓不同背景的人在同一個問題上多停留一會兒。"
+ },
+ {
+  "key": "act.nav.nav-aria-label",
+  "zh": "主導覽"
+ },
+ {
+  "key": "act.nav-toggle.button-aria-label",
+  "zh": "開啟選單"
+ },
+ {
+  "key": "act.eyebrow.p",
+  "zh": "01 — 活動形式"
+ },
+ {
+  "key": "act.section-title.h2",
+  "zh": "三種活動形式"
+ },
+ {
+  "key": "act.section-lede.p",
+  "zh": "形式不同，目的相同：讓方法被追問、讓結果被檢驗，讓原本不屬於同一個領域的人有機會對話。"
+ },
+ {
+  "key": "act.pillars-num.span",
+  "zh": "01"
+ },
+ {
+  "key": "act.pillars-num.span-2",
+  "zh": "02"
+ },
+ {
+  "key": "act.pillars-num.span-3",
+  "zh": "03"
+ },
+ {
+  "key": "act.pillars-title.h3",
+  "zh": "跨境交流會"
+ },
+ {
+  "key": "act.pillars-desc.p",
+  "zh": "以半天為單位，邀集粵港澳大灣區與海外的研究者，把植物基因組、臨床數據與醫療大模型放進同一份議程。"
+ },
+ {
+  "key": "act.pillars-title.h3-2",
+  "zh": "專題沙龍"
+ },
+ {
+  "key": "act.pillars-desc.p-2",
+  "zh": "一次一個題目，一小時為限：講者先講二十分鐘，其餘時間留給追問——沙龍的價值通常在後半段。"
+ },
+ {
+  "key": "act.pillars-title.h3-3",
+  "zh": "工作坊"
+ },
+ {
+  "key": "act.pillars-desc.p-3",
+  "zh": "動手為主，從資料清理到模型訓練：帶著自己的筆電來，離開時帶走一份能重跑的流程。"
+ },
+ {
+  "key": "act.eyebrow.p-2",
+  "zh": "02 — 活動日誌"
+ },
+ {
+  "key": "act.section-title.h2-2",
+  "zh": "已辦場次與現場紀錄"
+ },
+ {
+  "key": "act.section-lede.p-2",
+  "zh": "每一場都可以回溯到動態頁的完整紀錄；後續場次會先公告於動態頁。"
+ },
+ {
+  "key": "act.research-block-num.span",
+  "zh": "2026.08.14"
+ },
+ {
+  "key": "act.research-block-head.h2",
+  "zh": "Inaugural Cross-border Smart Health Forum <span class=\"research-block__zh\">首屆跨境智慧健康交流會</span>"
+ },
+ {
+  "key": "act.research-block.p",
+  "zh": "於中西創新學院舉行，線上與線下同步。五位嘉賓分別談植物泛基因組、水稻分子育種、AI 手衛生監測、Long COVID 隊列研究與醫療大模型。"
+ },
+ {
+  "key": "act.link-arrow.span",
+  "zh": "看完整紀錄"
+ },
+ {
+  "key": "act.research-block-num.span-2",
+  "zh": "2025.06.19"
+ },
+ {
+  "key": "act.research-block-head.h2-2",
+  "zh": "AI Salon #8 — AI Meets Genomics <span class=\"research-block__zh\">第八期 AI 沙龍：AI 結合基因組學</span>"
+ },
+ {
+  "key": "act.research-block.p-2",
+  "zh": "由數字科技學院助理教授陳俊杰主講，從多組學概念出發，說明定序技術的演進，以及機器學習如何改變基因科學的研究模式。"
+ },
+ {
+  "key": "act.link-arrow.span-2",
+  "zh": "看完整紀錄"
+ },
+ {
+  "key": "act.research-block-num.span-3",
+  "zh": "Rolling"
+ },
+ {
+  "key": "act.research-block-head.h2-3",
+  "zh": "Open Call — Research Assistants &amp; Interns <span class=\"research-block__zh\">研究助理與實習生持續招募</span>"
+ },
+ {
+  "key": "act.research-block.p-3",
+  "zh": "活動之外，實驗室全年接受研究助理與實習生加入，參與資料清理、模型訓練與視覺化；不預設工具基礎，但要求把流程記錄下來。"
+ },
+ {
+  "key": "act.link-arrow.span-3",
+  "zh": "看完整紀錄"
+ },
+ {
+  "key": "act.eyebrow.p-3",
+  "zh": "03 — 參與與合作"
+ },
+ {
+  "key": "act.section-title.h2-3",
+  "zh": "帶一個題目來，<br />或只是來聽"
+ },
+ {
+  "key": "act.section-lede.p-3",
+  "zh": "想協辦一場活動、帶一個題目來討論，或只是想知道下一次是什麼時候——都可以從一封信開始。"
+ },
+ {
+  "key": "act.cta-actions.span",
+  "zh": "聯絡實驗室"
+ },
+ {
+  "key": "act.cta-actions.span-2",
+  "zh": "看最新動態"
+ },
+ {
+  "key": "act.footer-col.a-6",
+  "zh": "AI for Genomics"
+ },
+ {
+  "key": "act.footer-col.a-7",
+  "zh": "Multi-omics"
+ },
+ {
+  "key": "act.footer-col.a-8",
+  "zh": "Molecular Simulation"
+ },
+ {
+  "key": "act.footer-col.a-9",
+  "zh": "Agri-Health"
+ },
+ {
+  "key": "act.footer-bottom.p",
+  "zh": "© <span id=\"year\">2026</span> AppAIBio Lab. 版權所有。"
+ },
+ {
+  "key": "act.footer-bottom.p-2",
+  "zh": "應用人工智能與生物信息實驗室　·　澳門中西創新學院"
+ },
+ {
+  "key": "act.to-top.button-aria-label",
+  "zh": "回到頁首"
+ },
+ {
+  "key": "ui.card-expand.open",
+  "zh": "查看詳情"
+ },
+ {
+  "key": "ui.card-expand.close",
+  "zh": "收起內容"
+ },
+ {
+  "key": "join.err.name-required",
+  "zh": "請填寫您的姓名。"
+ },
+ {
+  "key": "join.err.name-short",
+  "zh": "姓名至少需要 2 個字元。"
+ },
+ {
+  "key": "join.err.email-required",
+  "zh": "請填寫電子郵件。"
+ },
+ {
+  "key": "join.err.email-format",
+  "zh": "電子郵件格式不正確，例如 name@example.com。"
+ },
+ {
+  "key": "join.err.topic-required",
+  "zh": "請選擇聯絡主旨。"
+ },
+ {
+  "key": "join.err.message-required",
+  "zh": "請填寫訊息內容。"
+ },
+ {
+  "key": "join.err.message-short",
+  "zh": "訊息內容至少需要 10 個字元。"
+ },
+ {
+  "key": "join.status.invalid",
+  "zh": "請檢查表單中標示的欄位後再送出。"
+ },
+ {
+  "key": "join.status.sending",
+  "zh": "傳送中…"
+ },
+ {
+  "key": "join.status.success",
+  "zh": "訊息已送出，感謝您的聯絡。實驗室將於 2–3 個工作天內回覆。"
+ },
+ {
+  "key": "join.status.error",
+  "zh": "目前無法送出（可能尚未部署到 Netlify，或處於離線狀態）。請先依 README 部署，或直接以電郵聯絡實驗室。"
+ },
+ {
+  "key": "pub.nav.nav-aria-label",
+  "zh": "主導覽"
+ },
+ {
+  "key": "pub.nav-toggle.button-aria-label",
+  "zh": "開啟選單"
+ },
+ {
+  "key": "pub.to-top.button-aria-label",
+  "zh": "回到頁首"
+ },
+ {
+  "key": "pub.footer-col.a-6",
+  "zh": "AI 基因組學"
+ },
+ {
+  "key": "pub.footer-col.a-7",
+  "zh": "多體學整合"
+ },
+ {
+  "key": "pub.footer-col.a-8",
+  "zh": "分子模擬"
+ },
+ {
+  "key": "pub.footer-col.a-9",
+  "zh": "農業健康"
+ },
+ {
+  "key": "pub.footer-bottom.p",
+  "zh": "© <span id=\"year\">2026</span> AppAIBio Lab. 版權所有。"
+ },
+ {
+  "key": "pub.footer-bottom.p-2",
+  "zh": "應用人工智能與生物信息實驗室　·　澳門中西創新學院"
+ },
+ {
+  "key": "err404.h1",
+  "zh": "找不到這個頁面"
+ },
+ {
+  "key": "err404.lead",
+  "zh": "這個網址沒有對應的頁面，連結可能已經失效，或是在輸入時打錯了。你可以回到首頁重新開始，或直接前往研究方向總覽。"
+ },
+ {
+  "key": "err404.home",
+  "zh": "回首頁"
+ },
+ {
+  "key": "err404.research",
+  "zh": "看研究方向"
+ }
+]
