@@ -69,6 +69,17 @@
     padding: 4px 8px;
     font-size: 0.79rem;
   }
+
+  /* 搜尋膠囊跟著語言鈕一起收，兩顆才會一樣高 */
+  .nav-search {
+    width: 33px;
+    height: 33px;
+  }
+
+  .nav-search svg {
+    width: 13px;
+    height: 13px;
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -286,8 +297,10 @@
   .nav-search {
     display: flex;
     width: 100%;
+    height: auto;
     margin: 22px 0 0;
     padding: 13px 18px;
+    gap: 8px;
     justify-content: flex-start;
     border-color: rgba(255, 255, 255, 0.36);
     color: rgba(255, 255, 255, 0.9);

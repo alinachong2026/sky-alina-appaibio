@@ -252,6 +252,11 @@
     trigger = from || document.activeElement;
     wrap.hidden = false;
     document.body.classList.add("is-locked");
+    var navBtn = document.getElementById("navSearch");
+    if (navBtn) {
+      navBtn.classList.add("is-active");
+      navBtn.setAttribute("aria-expanded", "true");
+    }
     applyStaticText();
     input.value = "";
     render("");
@@ -266,6 +271,11 @@
     wrap.classList.remove("is-open");
     document.body.classList.remove("is-locked");
     wrap.hidden = true;
+    var navBtn = document.getElementById("navSearch");
+    if (navBtn) {
+      navBtn.classList.remove("is-active");
+      navBtn.setAttribute("aria-expanded", "false");
+    }
     if (trigger && typeof trigger.focus === "function") trigger.focus();
   }
 

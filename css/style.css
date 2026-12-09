@@ -129,9 +129,9 @@ html {
   scroll-behavior: smooth; /* 錨點捲動使用平滑效果（JS 亦會偵測） */
   /* 桌機基準字級：全站 rem 級距以此為基準同步縮放；
      行動版在 responsive.css 降回 16px / 15.5px。
-     18px 是在 1440 與 1280 實際瀏覽後的回調值：比 19.5px 再收一級，
-     大螢幕上正文不會顯得像被放大過。 */
-  font-size: 18px;
+     17px 是在 1440 與 1280 實際瀏覽後的回調值：比 18px 再收一級，
+     大螢幕上正文回到接近一般網站的閱讀密度。 */
+  font-size: 17px;
 }
 
 body {
@@ -1948,32 +1948,38 @@ html[lang="en"] .hero__title {
    導覽列一顆放大鏡負責開啟；面板本身由 js/search.js 建立，
    這裡只負責外觀。桌機只顯示圖示，抽屜裡才帶文字，避免選單擠壓。
    -------------------------------------------------------------------------- */
+/* 外觀刻意與右側「繁 / EN」膠囊同一套：同高度、同描邊、同字級，
+   開啟面板時填色轉深，對應語言鈕 is-active 的實心狀態。 */
 .nav-search {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
   margin-left: 14px;
-  padding: 7px 9px;
+  width: 34px;
+  height: 34px;
+  padding: 0;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: none;
   color: var(--muted);
-  font-family: var(--sans);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  line-height: 1;
-  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+  cursor: pointer;
+  transition: background 0.25s var(--ease), color 0.25s var(--ease),
+    border-color 0.25s var(--ease);
 }
 
 .nav-search svg {
-  width: 15px;
-  height: 15px;
+  width: 14px;
+  height: 14px;
 }
 
 .nav-search:hover {
   color: var(--ink);
-  border-color: var(--muted);
+}
+
+.nav-search.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--white);
 }
 
 .nav-search__label {
@@ -1987,7 +1993,12 @@ html[lang="en"] .hero__title {
 
 .site-header.is-transparent .nav-search:hover {
   color: var(--white);
-  border-color: rgba(255, 255, 255, 0.72);
+}
+
+.site-header.is-transparent .nav-search.is-active {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--ink);
 }
 
 /* 18.5.1 遮罩與面板 */

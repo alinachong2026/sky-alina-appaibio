@@ -85,7 +85,7 @@ HTML / CSS / JS 均以繁體中文註解說明區塊用途與邏輯，class 採�
 | 圓角 | 20px（卡片、hero 按鈕）／999px（膠囊按鈕與標籤）／12px（輸入框） | 一致的字形語言 |
 | 容器寬 | `--container: 1240px` + 左右內距 `clamp(20px, 2.6vw, 32px)` | 1440 寬下內容 1176px，1280 筆電不出橫向捲軸 |
 | 區塊留白 | `clamp(64px, 8.5vw, 118px)` | 隨視窗自適應的呼吸感 |
-| 基準字級 | `html { font-size: 18px }`（≥961px）／16px（≤960px）／15.5px（≤480px） | 桌機閱讀舒適，全站 rem 級距同步縮放 |
+| 基準字級 | `html { font-size: 17px }`（≥961px）／16px（≤960px）／15.5px（≤480px） | 桌機閱讀舒適，全站 rem 級距同步縮放 |
 
 版面以 **CSS Grid + Flexbox** 建立：`about-grid`、`card-grid`、`research-layout`、
 `join-layout`、`footer-top` 皆為 Grid；卡片內部與導覽列為 Flexbox。
